@@ -1,6 +1,6 @@
 # 🪨 Netherite Parser | 4 нод | фильтр по United Kingdom
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?security=reality&encryption=none&flow=xtls-rprx-vision&sni=ads.x5.ru&fp=firefox&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%207224
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@158.173.24.73:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%201096
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%203492
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%209611
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@195.206.235.36:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=be7b96t.nl1.h1clayd.click&fp=firefox&pbk=NaQItcfD_TKSsTnWWZjwiNQlxrYkoYM0AoWwvOm8pGg&sid=b6940e405b303656#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%208474
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%202364
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%206490
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%207564

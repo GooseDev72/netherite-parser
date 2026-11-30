@@ -1,5 +1,6 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по Sweden
+# 🪨 Netherite Parser | 4 нод | фильтр по Sweden
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@92.63.193.41:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=ruswedmicro2.gangplatform.com&fp=ios&pbk=Hk7E17R41exzrPKAOeETobKQ0LOAmuLSzFXdEwLSmiQ&sid=b92d7008f05da71e#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%203038
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%208738
-vmess://eyJ2IjoiMiIsImFkZCI6IjYyLjkzLjE2Ni4xODQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDUwMDMiLCJwcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDUwMDMifQ==
+vless://40de9d7e-c50c-4c01-a29c-3b82e2a7dd9d@179.254.109.217:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=swecen.ddoijtt3.cfd&fp=firefox&pbk=kywFawUMdrkYb_SQBl2b-rFANJw_2u1_W_ubb9FX61Y#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%202967
+vless://1dd30078-c035-4a9f-84ea-05eb0daa5afb@88.216.214.255:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=se.zainet.tech&fp=firefox&pbk=C7c9W3COhLMvGQ8WzGwqvULK1ua_K17nDzTDWbE-xGE&sid=54a55c80ed16f17b#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%204805
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%205000
+vmess://eyJ2IjoiMiIsImFkZCI6IjYyLjkzLjE2Ni4xODQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDk2NzMiLCJwcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDk2NzMifQ==

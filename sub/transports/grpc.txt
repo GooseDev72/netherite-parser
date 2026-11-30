@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по grpc
+# 🪨 Netherite Parser | 2 нод | фильтр по grpc
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%208738
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@79.182.70.123:443?security=reality&encryption=none&sni=ac08d6g.nl12.h1clayd.click&fp=firefox&pbk=kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ&sid=203d76e52ac3e4d8&type=grpc&serviceName=08d7df2d29ab#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204024
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%205000
