@@ -3,7 +3,7 @@ name: Update Sub
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 0 */1 * *'  # Every 24 hours
+    - cron: '0 */12 * * *'  # Every 24 hours
 
 permissions:
   contents: write
