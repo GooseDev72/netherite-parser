@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Russia
+# 🪨 Netherite Parser | 2 нод | фильтр по Russia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://18baf01c-99b2-4675-997c-1ec73e3eadff@45.158.197.237:8443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=apple.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Netherite%20-%203600
+vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@212.233.90.78:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=birch-ledger.justext.space&fp=edge&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&sid=2c6df23e#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Netherite%20-%201590
+vless://de541dcc-653b-42a9-9609-ce3646cb81d1@159.194.229.179:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=static.rutube.ru&fp=edge&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&sid=00000000#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Netherite%20-%208318

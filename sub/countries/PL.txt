@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Poland
+# 🪨 Netherite Parser | 2 нод | фильтр по Poland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.178.236:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=lesson1.schoolpizorbz.xyz&fp=firefox&pbk=AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s&sid=d14566fcec627162#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%202937
+vless://f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7@83.166.238.5:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=pl1.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%203045
+vless://21b483a0-7463-48a5-b586-b45c75746bfe@77.221.157.212:443?security=reality&encryption=none&sni=83c007g.pl11.h1clayd.shop&fp=firefox&pbk=zA8z62urSurIRsh3UtYmeW-bX4SmImdykUFneWKuyz0&sid=dc11a059ba234989&type=grpc&serviceName=77f4fa69a23e#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%207295

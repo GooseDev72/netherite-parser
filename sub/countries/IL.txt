@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Israel
+# 🪨 Netherite Parser | 3 нод | фильтр по Israel
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.238:443?security=reality&encryption=none&sni=80cb66x.nl13.h1clayd.click&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&sid=f72d4a2c7cbbacb1&type=xhttp&path=%2Fd610f026b146&host=80cb66x.nl13.h1clayd.click&mode=auto#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20-%20Netherite%20-%201549
+vless://26843758-24de-4f76-b5d0-624038e353c4@196.196.204.137:443?security=reality&encryption=none&sni=71b840t.de7.h1clayd.click&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20-%20Netherite%20-%201661
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.245:443?security=reality&encryption=none&sni=961ec0g.nl13.h1clayd.click&fp=edge&pbk=xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA&sid=6d289ff0f47c0aac&type=grpc&serviceName=7d5abcd7d8a1&mode=gun#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20-%20Netherite%20-%204258
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.238:443?security=reality&encryption=none&sni=80cb66x.nl13.h1clayd.click&pbk=jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0&sid=f72d4a2c7cbbacb1&type=xhttp&path=%2Fd610f026b146&host=80cb66x.nl13.h1clayd.click&mode=auto#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20-%20Netherite%20-%207503
