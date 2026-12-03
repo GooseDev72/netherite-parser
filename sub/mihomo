@@ -2,100 +2,62 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: 🇧🇷 Brazil - Netherite - 9305
-  type: hysteria2
-  server: 150.230.229.100
-  port: 20000
-  password: CyG0RFxMjzs41uQD4OLuHQ==
-  servername: hy2-br2.whuiy.xyz
-  tls: true
-  obfs: salamander
-  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
-- name: 🇨🇦 Canada - Netherite - 1462
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  client-fingerprint: firefox
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  tls: true
-- name: 🇨🇦 Canada - Netherite - 3607
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  tls: true
-- name: 🇨🇦 Canada - Netherite - 8796
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  tls: true
-- name: 🇨🇦 Canada - Netherite - 9751
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
-  client-fingerprint: random
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  tls: true
-- name: 🇨🇭 Switzerland - Netherite - 3159
+- name: 🇨🇦 Canada - Netherite - 6940
   type: ss
-  server: 79.127.184.75
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 184.107.106.78
+  port: 8388
+  password: itzvpn@321
   cipher: aes-256-gcm
-- name: 🇨🇭 Switzerland - Netherite - 3216
+- name: 🇨🇭 Switzerland - Netherite - 3916
   type: vless
-  server: 45.90.59.15
-  port: 443
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  server: nova-start-ff.whitenw.net
+  port: 9445
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
   client-fingerprint: firefox
-  servername: www.cloudflare.com
+  servername: ya.ru
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
+    public-key: 5u9aOb0EF0AXIFmiNpESRjnoUicYywJRag_wMjQ-Ugo
+    short-id: 83997501512339c5
   tls: true
-- name: 🇨🇭 Switzerland - Netherite - 5712
+- name: 🇨🇭 Switzerland - Netherite - 4570
+  type: vless
+  server: cdn73.whitenw.net
+  port: 9443
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: max.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: w1hKxuccArz4W66k0pyzLt7Rx36YqtvNWKfDfOWZSXw
+    short-id: 50a3e89210
+  tls: true
+- name: 🇨🇭 Switzerland - Netherite - 5507
   type: vmess
   server: 186.190.215.4
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
   tls: true
-- name: 🇨🇭 Switzerland - Netherite - 6204
+- name: 🇨🇭 Switzerland - Netherite - 6345
   type: vless
-  server: 45.90.59.15
-  port: 443
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-  client-fingerprint: random
-  servername: www.cloudflare.com
+  server: nova-start-ff.whitenw.net
+  port: 9445
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: max.ru
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: 19253fae84102271
+    public-key: w1hKxuccArz4W66k0pyzLt7Rx36YqtvNWKfDfOWZSXw
+    short-id: 50a3e89210
   tls: true
-- name: 🇨🇭 Switzerland - Netherite - 9595
+- name: 🇨🇭 Switzerland - Netherite - 6532
+  type: ss
+  server: leviko-ch0671.shopingggg.ir
+  port: 443
+  password: ncIkubmoDGslAA
+  cipher: chacha20-ietf-poly1305
+- name: 🇨🇭 Switzerland - Netherite - 6597
   type: vless
   server: 85.208.69.43
   port: 33055
@@ -108,133 +70,50 @@ proxies:
     short-id: '77'
   xhttp-opts:
     path: /
+    host: 85.208.69.43
   tls: true
-- name: 🇨🇾 Cyprus - Netherite - 6582
+- name: 🇨🇭 Switzerland - Netherite - 9285
   type: vless
-  server: 94.183.234.245
-  port: 443
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  client-fingerprint: qq
-  servername: www.bing.com
+  server: 186.190.215.12
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  client-fingerprint: ios
+  servername: cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   tls: true
-- name: 🇩🇪 Germany - Netherite - 2684
+- name: 🇩🇪 Germany - Netherite - 6996
   type: vless
-  server: 91.107.182.189
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  client-fingerprint: firefox
-  servername: hw8.iranichergh.com.
-  network: ws
-  ws-opts:
-    headers:
-      Host: hw8.iranichergh.com.
-  tls: true
-- name: 🇩🇪 Germany - Netherite - 3496
-  type: vless
-  server: 91.107.162.0
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  client-fingerprint: firefox
-  servername: hw7.jirjirakirani.com.
-  network: ws
-  ws-opts: {}
-  tls: true
-- name: 🇩🇪 Germany - Netherite - 5163
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  client-fingerprint: chrome
-  servername: hy.cksurge.ir
-  tls: true
-- name: 🇩🇪 Germany - Netherite - 6610
-  type: vless
-  server: 91.107.162.0
-  port: 993
-  uuid: 76f48d1f-113a-4f4a-b67b-ecc8dc172218
-  client-fingerprint: firefox
-  servername: hw7.jirjirakirani.com.
-  network: ws
-  ws-opts: {}
-  tls: true
-- name: 🇩🇪 Germany - Netherite - 7542
-  type: vless
-  server: 91.107.182.189
-  port: 993
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-  client-fingerprint: firefox
-  servername: hw8.iranichergh.com.
-  network: ws
-  ws-opts: {}
-  tls: true
-- name: 🇩🇪 Germany - Netherite - 8504
-  type: vless
-  server: 37.46.199.138
+  server: 94.156.170.208
   port: 443
-  uuid: f4006efc-db4c-0004-95de-c8b1f4165b95
-  client-fingerprint: chrome
-  servername: key-master-saver.com
+  uuid: ce43f090-5f37-4fce-a14b-aa2652514d6e
+  client-fingerprint: qq
+  servername: node.qaqulivp.xyz
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
+    public-key: --eQ-PkAvTh0vxq78KB8Jt0eI72FKKryjwHlbnwBKhc
   tls: true
-- name: 🇪🇪 Estonia - Netherite - 2704
+- name: 🇩🇪 Germany - Netherite - 7788
   type: vless
-  server: 179.236.128.195
-  port: 3388
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  server: 50.7.125.62
+  port: 2053
+  uuid: a4954b9e-c987-44f6-b11d-85b22a8f27bd
   client-fingerprint: firefox
-  servername: tr1-bp4.wcloud.su
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-- name: 🇫🇮 Finland - Netherite - 2069
-  type: vless
-  server: 186.243.168.87
-  port: 443
-  uuid: b8c6e0f8-f614-42d0-ab3f-e6e4b077d382
-  client-fingerprint: qq
-  servername: fi01.sonicservice.digital
-  network: grpc
-  grpc-opts:
-    grpc-service-name: api.v2.SyncService
-  reality-opts:
-    public-key: Bh7fbtpq1jbZONLhpX9bC_Y-vofhK6hj0_SeRl6Ux18
-  tls: true
-- name: 🇫🇮 Finland - Netherite - 2989
-  type: vless
-  server: 83.171.241.198
-  port: 443
-  uuid: 21b483a0-7463-48a5-b586-b45c75746bfe
-  client-fingerprint: firefox
-  servername: 9e98a9x.fi19.h1clayd.shop
-  network: xhttp
-  reality-opts:
-    public-key: PNu8KvgWx5t9bt9Y4CpuicUeEeRSSzLBIk8UspDWcmg
-    short-id: c20d4ec6b5e51e5e
-  xhttp-opts:
-    path: /9df1d9b3a6c8
-    host: 9e98a9x.fi19.h1clayd.shop
-  tls: true
-- name: 🇫🇮 Finland - Netherite - 3372
-  type: vless
-  server: 2.27.122.255
-  port: 443
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
-  client-fingerprint: qq
-  servername: sun9-37.userapi.com
+  servername: germka.romennaya.xyz
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
+    public-key: ZN-bwptpqDDxt9jeiE-FVF6bpXg6ZlrzNwUnoI1760s
+    short-id: 043b0bdef990d053
   tls: true
-- name: 🇫🇮 Finland - Netherite - 4041
+- name: 🇩🇪 Germany - Netherite - 8788
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇫🇮 Finland - Netherite - 1847
   type: vless
   server: 31.76.8.195
   port: 443
@@ -246,218 +125,157 @@ proxies:
     public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
     short-id: ae3cdc4eca7374a8
   tls: true
-- name: 🇫🇮 Finland - Netherite - 7741
+- name: 🇫🇮 Finland - Netherite - 4504
   type: vless
-  server: 77.90.161.15
+  server: 107.150.93.52
   port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  client-fingerprint: firefox
-  servername: help-b8i3.saffronheath.org
-  alpn:
-  - h2
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+  uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
+  client-fingerprint: chrome
+  servername: 30b206c7.ferrin.uk
+  network: xhttp
+  xhttp-opts: {}
   tls: true
-- name: 🇫🇮 Finland - Netherite - 9115
+- name: 🇫🇮 Finland - Netherite - 4702
   type: vless
-  server: 83.171.241.198
-  port: 443
-  uuid: 21b483a0-7463-48a5-b586-b45c75746bfe
+  server: 31.77.138.5
+  port: 8443
+  uuid: 55ba7b31-b0eb-4362-9c9b-fc53b0a53fab
   client-fingerprint: firefox
-  servername: 2988fct.fi19.h1clayd.shop
+  servername: fi1.setlocation.top
+  network: xhttp
+  reality-opts:
+    public-key: _vM-bkfP3LPoYxXcsg7xvvbmohVc_8lE4g1k2M1AzgA
+    short-id: f0a8d9cb118ebeac
+  xhttp-opts:
+    path: /5df89ea05d2a
+  tls: true
+- name: 🇫🇮 Finland - Netherite - 4816
+  type: vless
+  server: 201.24.125.191
+  port: 25570
+  uuid: 740b9c33-3f1a-4269-bd09-a9fa7e4a80c1
+  client-fingerprint: firefox
+  servername: kookas.fi
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: QMeLTdN_Y2aTOFgK60hpVFRGi9DHMciGTp1JHAytFnk
-    short-id: c47890ee1df3f1a8
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
   tls: true
-- name: 🇫🇷 France - Netherite - 2527
-  type: vless
-  server: 82.202.183.4
-  port: 443
-  uuid: 59c583be-e58b-4ca7-8fd3-23312c3ddf21
-  client-fingerprint: firefox
-  servername: smart-api01.burevestnik.io
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ
-  tls: true
-- name: 🇫🇷 France - Netherite - 5595
-  type: vless
-  server: 62.210.91.2
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  client-fingerprint: random
-  servername: fuck.rkn
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  tls: true
-- name: 🇫🇷 France - Netherite - 5921
-  type: vless
-  server: 48.103.226.75
-  port: 2096
-  uuid: d1f5e425-5c73-4138-a061-c3cc38245eed
-  client-fingerprint: firefox
-  servername: uu4bf9ej9uvn.billhalves.net
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: WcbmC3lIDNddSVM0aBruf3dyRu8scW7FlltwT9WR0Uk
-    short-id: 05777e381210719e
-  tls: true
-- name: 🇫🇷 France - Netherite - 7247
+- name: 🇫🇷 France - Netherite - 5591
   type: ss
-  server: 167.17.64.22
+  server: 79.137.99.183
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇬🇧 United Kingdom - Netherite - 3768
-  type: hysteria2
-  server: 128.254.186.163
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  servername: mother-earth.fyi
-  tls: true
-- name: 🇬🇧 United Kingdom - Netherite - 4982
-  type: hysteria2
-  server: 128.254.186.113
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  servername: mother-earth.fyi
-  tls: true
-- name: 🇬🇧 United Kingdom - Netherite - 6281
+- name: 🇬🇧 United Kingdom - Netherite - 4152
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇬🇧 United Kingdom - Netherite - 4203
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇬🇧 United Kingdom - Netherite - 4855
   type: vless
-  server: 31.76.39.214
-  port: 443
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
+  server: 138.124.125.193
+  port: 10444
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
   client-fingerprint: firefox
-  servername: ldepta.shhgang.top
+  servername: ads.x5.ru
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: uNL3_EHXan1xpM4dOZDPN46p0hKl33r1KFKXeLkNUzQ
-    short-id: 33d8d13bbf075eda
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
   tls: true
-- name: 🇬🇧 United Kingdom - Netherite - 8321
+- name: 🇭🇰 Hong Kong SAR China - Netherite - 5643
   type: hysteria2
-  server: 128.254.186.213
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  servername: mother-earth.fyi
-  tls: true
-- name: 🇬🇷 Greece - Netherite - 2091
-  type: vless
-  server: 85.90.197.220
+  server: 203.198.86.142
   port: 443
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-  client-fingerprint: chrome
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
+  password: 19dd9c70-e4a5-11ed-8347-f23c9164ca5d
+  servername: 273d1420-tmm5c0-tug19l-1go3q.nw4.hyhuawei.com
   tls: true
-- name: 🇮🇱 Israel - Netherite - 4003
-  type: vless
-  server: 164.37.224.245
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  client-fingerprint: edge
-  servername: 961ec0g.nl13.h1clayd.click
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7d5abcd7d8a1
-  reality-opts:
-    public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-    short-id: 6d289ff0f47c0aac
-  tls: true
-- name: 🇮🇱 Israel - Netherite - 4199
-  type: vless
-  server: 164.37.224.238
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  client-fingerprint: ''
-  servername: 80cb66x.nl13.h1clayd.click
-  network: xhttp
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: f72d4a2c7cbbacb1
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-  tls: true
-- name: 🇮🇹 Italy - Netherite - 3112
+- name: 🇮🇹 Italy - Netherite - 2706
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇮🇹 Italy - Netherite - 4311
   type: ss
   server: 202.50.253.45
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇮🇹 Italy - Netherite - 3939
-  type: vless
-  server: 168.113.143.31
-  port: 443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  client-fingerprint: firefox
-  servername: glyphs.larchstatic.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  tls: true
-- name: 🇮🇹 Italy - Netherite - 4246
+- name: 🇮🇹 Italy - Netherite - 5086
   type: ss
   server: 202.50.253.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇮🇹 Italy - Netherite - 5630
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇮🇹 Italy - Netherite - 7221
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-- name: 🇮🇹 Italy - Netherite - 8207
-  type: vless
-  server: 82.118.16.187
-  port: 443
-  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
-  client-fingerprint: firefox
-  servername: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
-    short-id: cd6065902eea7a02
-  tls: true
-- name: 🇮🇹 Italy - Netherite - 9257
+- name: 🇮🇹 Italy - Netherite - 6074
   type: ss
   server: 202.50.253.90
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇮🇹 Italy - Netherite - 9910
+- name: 🇮🇹 Italy - Netherite - 6631
   type: ss
   server: 202.50.253.36
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇰🇷 South Korea - Netherite - 4664
+- name: 🇮🇹 Italy - Netherite - 6756
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇮🇹 Italy - Netherite - 7571
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇮🇹 Italy - Netherite - 7726
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇮🇹 Italy - Netherite - 9691
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇱🇧 Lebanon - Netherite - 6405
   type: vless
-  server: 43.155.208.90
+  server: 85.93.2.235
   port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  uuid: e57b874a-f3d4-40be-8aa8-5b8b0b493e05
   client-fingerprint: firefox
-  servername: w.fugui.us
+  servername: rick.mult-fandom.ru
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: 9cab9354c40d5f68
+    public-key: 5qVucogFLYlZOsG8DdX3dZRTr_2llj6_1OtZ9YfoilM
+    short-id: b12ebda62333a16a
   tls: true
-- name: 🇱🇻 Latvia - Netherite - 1260
+- name: 🇱🇻 Latvia - Netherite - 2230
+  type: vless
+  server: 195.123.213.28
+  port: 443
+  uuid: 02fcc1a4-ee90-4970-8bbb-4ffaa8109d24
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
+    short-id: 5c256336e3b673fa
+  tls: true
+- name: 🇱🇻 Latvia - Netherite - 9257
   type: vless
   server: 195.123.213.28
   port: 443
@@ -469,7 +287,104 @@ proxies:
     public-key: NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo
     short-id: 5c256336e3b673fa
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 1435
+- name: 🇳🇱 Netherlands - Netherite - 1021
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 1786
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 2710
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 2828
+  type: vless
+  server: 79.137.207.36
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  servername: ac08d6g.nl12.h1clayd.click
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 08d7df2d29ab
+  reality-opts:
+    public-key: kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ
+    short-id: 203d76e52ac3e4d8
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 3293
+  type: vless
+  server: 51.158.206.34
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  client-fingerprint: chrome
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 3431
+  type: vless
+  server: a6888ft.nl24.h1clayd.shop
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  servername: a6888ft.nl24.h1clayd.shop
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: cg4_tmGwCKCzKTTs4KRJwZUGPNwPmrjwfBRCnjnpFQg
+    short-id: f437526a9228ca85
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 4197
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 4443
+  type: vless
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  servername: fuck.rkn
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 5633
+  type: vless
+  server: nova-start-ff.whitenw.net
+  port: 9445
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: ivi.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw
+    short-id: 6f17e70fd27d20f6
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 5967
+  type: vless
+  server: 217.60.35.140
+  port: 443
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: ne.scalefou.quest
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8fYnfMNqrNov8YL6ItAjHLgODQDYy32KPQ3dQgoPQXI
+    short-id: bde54127838a9f55
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 6593
   type: vless
   server: 164.37.224.207
   port: 443
@@ -481,31 +396,18 @@ proxies:
     public-key: SB5NkiJAVAUvgtYdPgv9OyrPay4EJqxhCYZxHK8pBwQ
     short-id: b1174b48b937c151
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 2806
-  type: ss
-  server: 178.83.185.156
-  port: 8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  cipher: chacha20-ietf-poly1305
-- name: 🇳🇱 Netherlands - Netherite - 3215
-  type: ss
-  server: 82.38.31.49
-  port: 8080
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  cipher: chacha20-ietf-poly1305
-- name: 🇳🇱 Netherlands - Netherite - 3883
+- name: 🇳🇱 Netherlands - Netherite - 6634
   type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  client-fingerprint: qq
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
+  server: 51.15.16.68
+  port: 2053
+  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  client-fingerprint: ios
+  servername: www.apple.com
   reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: a9c11b06829163c9
+    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
+    short-id: e9272cf492b43a48
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 6225
+- name: 🇳🇱 Netherlands - Netherite - 7058
   type: vless
   server: 51.15.16.68
   port: 2053
@@ -516,572 +418,298 @@ proxies:
     public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
     short-id: e9272cf492b43a48
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 6306
+- name: 🇳🇱 Netherlands - Netherite - 7310
+  type: ss
+  server: 82.38.31.157
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 7576
   type: vless
-  server: 50.7.41.56
-  port: 443
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+  server: 51.158.206.26
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   client-fingerprint: firefox
-  servername: data1.inboxlv.app
+  servername: fuck.rkn
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7005
-  type: vless
-  server: 2.59.183.167
+- name: 🇳🇱 Netherlands - Netherite - 8481
+  type: ss
+  server: 193.29.139.235
   port: 443
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 8940
+  type: ss
+  server: 82.38.31.66
+  port: 8080
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  cipher: chacha20-ietf-poly1305
+- name: 🇳🇱 Netherlands - Netherite - 9466
+  type: vless
+  server: cdn315.whitenw.net
+  port: 8443
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
   client-fingerprint: firefox
-  servername: www.samsung.com
-  reality-opts:
-    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7063
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  client-fingerprint: chrome
-  servername: vkvd754.okcdn.ru
+  servername: ivi.ru
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
+    public-key: 8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw
+    short-id: 6f17e70fd27d20f6
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7620
-  type: ss
-  server: 82.38.31.210
-  port: 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  cipher: chacha20-ietf-poly1305
-- name: 🇳🇱 Netherlands - Netherite - 8374
-  type: ss
-  server: 193.29.139.168
-  port: 8080
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  cipher: chacha20-ietf-poly1305
-- name: 🇳🇱 Netherlands - Netherite - 8630
-  type: ss
-  server: 82.38.31.190
-  port: 8080
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  cipher: chacha20-ietf-poly1305
-- name: 🇵🇱 Poland - Netherite - 1531
+- name: 🇵🇱 Poland - Netherite - 2110
   type: vless
-  server: 77.221.157.212
-  port: 443
-  uuid: 21b483a0-7463-48a5-b586-b45c75746bfe
+  server: cdn73.whitenw.net
+  port: 9443
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
   client-fingerprint: firefox
-  servername: 83c007g.pl11.h1clayd.shop
+  servername: mail.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lKV74DJlv-0KY677YfuQG476ALwzfLYnke8PKrndzUg
+    short-id: 7709c74800af95ee
+  tls: true
+- name: 🇵🇱 Poland - Netherite - 3157
+  type: vless
+  server: 201.58.178.207
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: firefox
+  servername: lesson2.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+  tls: true
+- name: 🇵🇱 Poland - Netherite - 3451
+  type: vless
+  server: 201.58.190.223
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: ios
+  servername: lesson7.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE
+    short-id: 2e3656d5425ca623
+  tls: true
+- name: 🇵🇱 Poland - Netherite - 5886
+  type: vless
+  server: nova-start-ff.whitenw.net
+  port: 9445
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: dzen.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lKV74DJlv-0KY677YfuQG476ALwzfLYnke8PKrndzUg
+    short-id: 7709c74800af95ee
+  tls: true
+- name: 🇵🇱 Poland - Netherite - 6216
+  type: vless
+  server: 201.58.178.197
+  port: 443
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  client-fingerprint: ios
+  servername: lesson4.schoolpizorbz.xyz
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  tls: true
+- name: 🇵🇱 Poland - Netherite - 9335
+  type: vless
+  server: nova-start-ff.whitenw.net
+  port: 9445
+  uuid: 5463384b-759b-4e7b-acc6-07c822a210ce
+  client-fingerprint: firefox
+  servername: pochta.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lKV74DJlv-0KY677YfuQG476ALwzfLYnke8PKrndzUg
+    short-id: 7709c74800af95ee
+  tls: true
+- name: 🇷🇺 Russia - Netherite - 8298
+  type: vless
+  server: 212.233.90.78
+  port: 443
+  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
+  client-fingerprint: ios
+  servername: birch-ledger.justext.space
+  alpn:
+  - h2
+  - http/1.1
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
+    short-id: 2c6df23e
+  tls: true
+- name: 🇸🇪 Sweden - Netherite - 8105
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  client-fingerprint: ios
+  servername: 138-124-86-230.sslip.io
   network: grpc
   grpc-opts:
-    grpc-service-name: 77f4fa69a23e
-  reality-opts:
-    public-key: zA8z62urSurIRsh3UtYmeW-bX4SmImdykUFneWKuyz0
-    short-id: dc11a059ba234989
+    grpc-service-name: 138-124-86-230-sslip-io
   tls: true
-- name: 🇵🇱 Poland - Netherite - 6521
-  type: vless
-  server: 83.166.238.5
-  port: 443
-  uuid: f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7
-  client-fingerprint: firefox
-  servername: pl1.stich.my
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  tls: true
-- name: 🇷🇺 Russia - Netherite - 4326
-  type: vless
-  server: 159.194.229.179
-  port: 443
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
-  client-fingerprint: edge
-  servername: static.rutube.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 1122
-  type: vless
-  server: 88.216.130.34
-  port: 443
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  client-fingerprint: firefox
-  servername: push.shiftsforge.com
-  network: grpc
-  grpc-opts:
-    grpc-service-name: stats.v1.MetricsService
-  reality-opts:
-    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
-    short-id: 349f9f0a3b3c50ea
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 1355
-  type: hysteria2
-  server: 5.59.206.76
-  port: 8445
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  servername: edge-ru8.dataload-cdn.ru
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 2029
-  type: vless
-  server: 64.112.125.40
-  port: 443
-  uuid: 4618cebd-e1e9-45c3-be98-d9d6e3ee8bef
-  client-fingerprint: firefox
-  servername: 362c1eg.se1.h1clayd.click
-  network: grpc
-  grpc-opts: {}
-  reality-opts:
-    public-key: BLhS7fE4Yh6kAADw7yRIn2PzKun-JDagJHJNOePYRSY
-    short-id: bee802ae4ab66496
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 3380
+- name: 🇸🇪 Sweden - Netherite - 8286
   type: vmess
   server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   servername: xmfhlpy.com
   tls: true
-- name: 🇸🇪 Sweden - Netherite - 5000
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  servername: 138-124-86-230.sslip.io
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 5231
-  type: vless
-  server: 13.49.210.251
-  port: 443
-  uuid: b61ae2d2-d2f7-4c3e-9ed3-cc8f5bc4eef9
-  client-fingerprint: firefox
-  servername: youtubekids.com
-  reality-opts:
-    public-key: UYkllxWTVSkEBbGwEpU_w1bdecYSwJqHOCLrnIyj0yI
-    short-id: '962427'
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 5471
-  type: vless
-  server: 82.202.139.118
-  port: 443
-  uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
-  client-fingerprint: firefox
-  servername: fi2.stich.my
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 8445
-  type: vless
-  server: 88.216.214.255
-  port: 443
-  uuid: 4016fe99-668f-40ca-bdf6-5d12e75ebb6b
-  client-fingerprint: firefox
-  servername: se.zainet.tech
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: C7c9W3COhLMvGQ8WzGwqvULK1ua_K17nDzTDWbE-xGE
-    short-id: 54a55c80ed16f17b
-  tls: true
-- name: 🇸🇪 Sweden - Netherite - 9668
-  type: vless
-  server: 13.49.210.251
-  port: 2083
-  uuid: cdd6fdc9-6400-4545-aae1-e6d4d16bbab3
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /x46rfu
-  tls: true
-- name: 🇺🇸 United States - Netherite - 1182
-  type: vless
-  server: 177.202.118.137
-  port: 3383
-  uuid: 06e4106d-7ba1-4a09-8693-c9468da434ca
-  client-fingerprint: firefox
-  servername: al1-goykb.vpvr4ib84nuv6hdkt.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Jn4sKWFs3O7IIhN33wDNT65vIH1Xr5dU8L35qXCb8jI
-    short-id: b4aa9aa9e6e3eb7f
-  tls: true
-- name: 🇺🇸 United States - Netherite - 1496
-  type: vless
-  server: 177.202.118.137
-  port: 3383
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: al1-goykb.vpvr4ib84nuv6hdkt.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Jn4sKWFs3O7IIhN33wDNT65vIH1Xr5dU8L35qXCb8jI
-    short-id: b4aa9aa9e6e3eb7f
-  tls: true
-- name: 🇺🇸 United States - Netherite - 2173
-  type: vless
-  server: 48.103.226.72
-  port: 3443
-  uuid: d1f5e425-5c73-4138-a061-c3cc38245eed
-  client-fingerprint: firefox
-  servername: so5hvogq5llr.billhalves.net
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KpQ2BUChThuXlSlEHt3UWUI8jbKBkyHLggVPduhwJ2c
-    short-id: d7b315fc1bd17a9c
-  tls: true
-- name: 🇺🇸 United States - Netherite - 2909
+- name: 🇸🇪 Sweden - Netherite - 8974
   type: ss
-  server: 137.184.89.151
+  server: 138.199.55.243
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇺🇸 United States - Netherite - 2952
-  type: vless
-  server: 177.202.118.19
-  port: 3103
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: nl2-ykb86k.vpvr4ib84nuv6hdkt.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-- name: 🇺🇸 United States - Netherite - 3220
-  type: vless
-  server: 153.52.155.139
-  port: 8459
-  uuid: 1466443a-f581-4df6-869b-8c6b4e07cff0
-  client-fingerprint: firefox
-  servername: nl-edge.airlinesvpn.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mTSn98b4yZG3im3ITn-kNLPbT8ljc9ILvAqiT4jyKXk
-    short-id: 0f0e381ec0c4690d
-  tls: true
-- name: 🇺🇸 United States - Netherite - 3833
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
-  client-fingerprint: firefox
-  servername: worker3.jegakey970.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.jegakey970.workers.dev
-  tls: true
-- name: 🇺🇸 United States - Netherite - 3848
-  type: vless
-  server: 85.117.240.253
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  servername: e293c7t.us3.h1clayd.click
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  tls: true
-- name: 🇺🇸 United States - Netherite - 4411
-  type: ss
-  server: 216.105.168.18
-  port: 443
-  password: bQZl7HDxSabr1FurTYQHFU
-  cipher: chacha20-ietf-poly1305
-- name: 🇺🇸 United States - Netherite - 4448
-  type: vless
-  server: 177.202.118.193
-  port: 3255
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: ee1-g4i.wcloud.su
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: tjlsBWKnK2jXuxVaBAxEYu3ijgMQEmRaLnVOgF7gWH8
-    short-id: d3e9e543bb72753b
-  tls: true
-- name: 🇺🇸 United States - Netherite - 4599
-  type: vless
-  server: 177.202.118.19
-  port: 3197
-  uuid: 8c0b4bcc-3cd7-4e85-b291-543725e923d2
-  client-fingerprint: firefox
-  servername: nl2-ykb86k.vpvr4ib84nuv6hdkt.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-- name: 🇺🇸 United States - Netherite - 4991
+- name: 🇺🇸 United States - Netherite - 1299
   type: ss
   server: 156.146.38.168
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
-- name: 🇺🇸 United States - Netherite - 5566
-  type: vless
-  server: 45.89.105.218
-  port: 443
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  client-fingerprint: firefox
-  servername: e293c7t.us3.h1clayd.click
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
-    short-id: 449f801b009f33f4
-  tls: true
-- name: 🇺🇸 United States - Netherite - 6038
-  type: vless
-  server: 45.15.152.108
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  client-fingerprint: firefox
-  servername: 01deb3x.us17.h1clayd.shop
-  network: xhttp
-  reality-opts:
-    public-key: _KvZowxMwXAMrM3M4oTa8pEARpwfqfHPxGUoc5qDlTo
-    short-id: ce45a2d49b7ee09d
-  xhttp-opts:
-    path: /75a1cf27e689
-  tls: true
-- name: 🇺🇸 United States - Netherite - 6268
-  type: vless
-  server: 177.202.118.77
-  port: 3356
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-- name: 🇺🇸 United States - Netherite - 6356
-  type: vless
-  server: 177.202.118.77
-  port: 3354
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: wpbkgi5ov.vpvr4ib84nuv6hdkt.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LZuSTZtXIX7nbJVG2bZNGHMi_GKE5B9_9S_nQC4i9jk
-    short-id: b174a35f08c053d6
-  tls: true
-- name: 🇺🇸 United States - Netherite - 6652
-  type: vless
-  server: 45.15.186.117
-  port: 443
-  uuid: 027db9ca-d060-4148-9a36-33e1c0bf5267
-  client-fingerprint: firefox
-  servername: 46804et.us14.h1clayd.click
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: VoLkB0p3FjSbF5JE2rPZWuz_mIiO9ssoK8JTgq8t3jo
-    short-id: eb848d133bbb3690
-  tls: true
-- name: 🇺🇸 United States - Netherite - 7177
-  type: vless
-  server: 177.202.118.146
-  port: 3014
-  uuid: c699eb04-849b-4caa-b480-f8827c18ba84
-  client-fingerprint: firefox
-  servername: al2-gibjtn.vpvr4ib84nuv6hdkt.ru
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: gmldKuX9fL5OZnOYXIMoAh0vuyDCkGuTsZnVmEluE00
-    short-id: 0d610ac8ea41f8f0
-  tls: true
-- name: 🇺🇸 United States - Netherite - 7472
-  type: vless
-  server: 177.202.118.193
-  port: 3257
-  uuid: 6f1ac2ee-4382-4869-9049-1a07e3bdc3dd
-  client-fingerprint: firefox
-  servername: ee1-g4i.wcloud.su
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-  tls: true
-- name: 🇺🇸 United States - Netherite - 7642
-  type: vless
-  server: 48.103.148.166
-  port: 30443
-  uuid: d1f5e425-5c73-4138-a061-c3cc38245eed
-  client-fingerprint: firefox
-  servername: nvg203newh.hueproof.org
-  network: xhttp
-  reality-opts:
-    public-key: SIW_MUxZyEpseVJcJMwvjmbvVN5LXgIZLAGDzokFYWE
-    short-id: ea5cf85090a5ece2
-  xhttp-opts:
-    path: /vrjiyf8q4z
-    host: nvg203newh.hueproof.org
-  tls: true
-- name: 🇺🇸 United States - Netherite - 8208
-  type: hysteria2
-  server: 84.54.44.219
-  port: 9447
-  password: 6260affa-b5c5-4bf5-9968-a172032ffd5d
-  servername: hy-chi.velo-vpn.org
-  alpn:
-  - h3
-  tls: true
-- name: 🇺🇸 United States - Netherite - 8328
+- name: 🇺🇸 United States - Netherite - 1362
   type: ss
   server: 169.197.142.68
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇺🇸 United States - Netherite - 8419
-  type: vless
-  server: 45.15.152.108
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  client-fingerprint: firefox
-  servername: b1aa2fg.us17.h1clayd.shop
-  network: grpc
-  grpc-opts:
-    grpc-service-name: a1dee2fa589c
-  reality-opts:
-    public-key: o61DpIpTzQGC_1UrjvC6a9PbIC1PYOvNEIQ-bHFE0kM
-    short-id: a30d22c37be936ed
-  tls: true
-- name: 🇺🇸 United States - Netherite - 8776
+- name: 🇺🇸 United States - Netherite - 2561
   type: ss
-  server: 23.150.152.38
+  server: 40.160.86.43
+  port: 8388
+  password: itzvpn@321
+  cipher: aes-256-gcm
+- name: 🇺🇸 United States - Netherite - 3526
+  type: ss
+  server: 156.146.38.169
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: 🇺🇸 United States - Netherite - 4351
+  type: ss
+  server: 156.146.38.170
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+- name: 🇺🇸 United States - Netherite - 6808
+  type: ss
+  server: 185.215.132.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-- name: 🇺🇸 United States - Netherite - 8951
-  type: ss
-  server: 108.181.9.202
-  port: 443
-  password: G5p6ww4o67HB
-  cipher: chacha20-ietf-poly1305
-- name: 🇺🇸 United States - Netherite - 9599
+- name: 🇺🇸 United States - Netherite - 8381
   type: vless
-  server: 169.40.42.74
+  server: 38.145.220.193
   port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  client-fingerprint: chrome
-  servername: yahoo.com
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  client-fingerprint: ''
+  servername: www.cloudflare.com
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
   tls: true
-- name: 🇺🇸 United States - Netherite - 9663
+- name: 🇺🇸 United States - Netherite - 8688
   type: ss
   server: 173.244.56.9
   port: 443
   password: shadowsocks
   cipher: aes-128-gcm
+- name: 🇺🇸 United States - Netherite - 9017
+  type: ss
+  server: 23.150.152.38
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+- name: 🇺🇸 United States - Netherite - 9202
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 🇧🇷 Brazil - Netherite - 9305
-  - 🇨🇦 Canada - Netherite - 1462
-  - 🇨🇦 Canada - Netherite - 3607
-  - 🇨🇦 Canada - Netherite - 8796
-  - 🇨🇦 Canada - Netherite - 9751
-  - 🇨🇭 Switzerland - Netherite - 3159
-  - 🇨🇭 Switzerland - Netherite - 3216
-  - 🇨🇭 Switzerland - Netherite - 5712
-  - 🇨🇭 Switzerland - Netherite - 6204
-  - 🇨🇭 Switzerland - Netherite - 9595
-  - 🇨🇾 Cyprus - Netherite - 6582
-  - 🇩🇪 Germany - Netherite - 2684
-  - 🇩🇪 Germany - Netherite - 3496
-  - 🇩🇪 Germany - Netherite - 5163
-  - 🇩🇪 Germany - Netherite - 6610
-  - 🇩🇪 Germany - Netherite - 7542
-  - 🇩🇪 Germany - Netherite - 8504
-  - 🇪🇪 Estonia - Netherite - 2704
-  - 🇫🇮 Finland - Netherite - 2069
-  - 🇫🇮 Finland - Netherite - 2989
-  - 🇫🇮 Finland - Netherite - 3372
-  - 🇫🇮 Finland - Netherite - 4041
-  - 🇫🇮 Finland - Netherite - 7741
-  - 🇫🇮 Finland - Netherite - 9115
-  - 🇫🇷 France - Netherite - 2527
-  - 🇫🇷 France - Netherite - 5595
-  - 🇫🇷 France - Netherite - 5921
-  - 🇫🇷 France - Netherite - 7247
-  - 🇬🇧 United Kingdom - Netherite - 3768
-  - 🇬🇧 United Kingdom - Netherite - 4982
-  - 🇬🇧 United Kingdom - Netherite - 6281
-  - 🇬🇧 United Kingdom - Netherite - 8321
-  - 🇬🇷 Greece - Netherite - 2091
-  - 🇮🇱 Israel - Netherite - 4003
-  - 🇮🇱 Israel - Netherite - 4199
-  - 🇮🇹 Italy - Netherite - 3112
-  - 🇮🇹 Italy - Netherite - 3939
-  - 🇮🇹 Italy - Netherite - 4246
-  - 🇮🇹 Italy - Netherite - 5630
-  - 🇮🇹 Italy - Netherite - 7221
-  - 🇮🇹 Italy - Netherite - 8207
-  - 🇮🇹 Italy - Netherite - 9257
-  - 🇮🇹 Italy - Netherite - 9910
-  - 🇰🇷 South Korea - Netherite - 4664
-  - 🇱🇻 Latvia - Netherite - 1260
-  - 🇳🇱 Netherlands - Netherite - 1435
-  - 🇳🇱 Netherlands - Netherite - 2806
-  - 🇳🇱 Netherlands - Netherite - 3215
-  - 🇳🇱 Netherlands - Netherite - 3883
-  - 🇳🇱 Netherlands - Netherite - 6225
-  - 🇳🇱 Netherlands - Netherite - 6306
-  - 🇳🇱 Netherlands - Netherite - 7005
-  - 🇳🇱 Netherlands - Netherite - 7063
-  - 🇳🇱 Netherlands - Netherite - 7620
-  - 🇳🇱 Netherlands - Netherite - 8374
-  - 🇳🇱 Netherlands - Netherite - 8630
-  - 🇵🇱 Poland - Netherite - 1531
-  - 🇵🇱 Poland - Netherite - 6521
-  - 🇷🇺 Russia - Netherite - 4326
-  - 🇸🇪 Sweden - Netherite - 1122
-  - 🇸🇪 Sweden - Netherite - 1355
-  - 🇸🇪 Sweden - Netherite - 2029
-  - 🇸🇪 Sweden - Netherite - 3380
-  - 🇸🇪 Sweden - Netherite - 5000
-  - 🇸🇪 Sweden - Netherite - 5231
-  - 🇸🇪 Sweden - Netherite - 5471
-  - 🇸🇪 Sweden - Netherite - 8445
-  - 🇸🇪 Sweden - Netherite - 9668
-  - 🇺🇸 United States - Netherite - 1182
-  - 🇺🇸 United States - Netherite - 1496
-  - 🇺🇸 United States - Netherite - 2173
-  - 🇺🇸 United States - Netherite - 2909
-  - 🇺🇸 United States - Netherite - 2952
-  - 🇺🇸 United States - Netherite - 3220
-  - 🇺🇸 United States - Netherite - 3833
-  - 🇺🇸 United States - Netherite - 3848
-  - 🇺🇸 United States - Netherite - 4411
-  - 🇺🇸 United States - Netherite - 4448
-  - 🇺🇸 United States - Netherite - 4599
-  - 🇺🇸 United States - Netherite - 4991
-  - 🇺🇸 United States - Netherite - 5566
-  - 🇺🇸 United States - Netherite - 6038
-  - 🇺🇸 United States - Netherite - 6268
-  - 🇺🇸 United States - Netherite - 6356
-  - 🇺🇸 United States - Netherite - 6652
-  - 🇺🇸 United States - Netherite - 7177
-  - 🇺🇸 United States - Netherite - 7472
-  - 🇺🇸 United States - Netherite - 7642
-  - 🇺🇸 United States - Netherite - 8208
-  - 🇺🇸 United States - Netherite - 8328
-  - 🇺🇸 United States - Netherite - 8419
-  - 🇺🇸 United States - Netherite - 8776
-  - 🇺🇸 United States - Netherite - 8951
-  - 🇺🇸 United States - Netherite - 9599
-  - 🇺🇸 United States - Netherite - 9663
+  - 🇨🇦 Canada - Netherite - 6940
+  - 🇨🇭 Switzerland - Netherite - 3916
+  - 🇨🇭 Switzerland - Netherite - 4570
+  - 🇨🇭 Switzerland - Netherite - 5507
+  - 🇨🇭 Switzerland - Netherite - 6345
+  - 🇨🇭 Switzerland - Netherite - 6532
+  - 🇨🇭 Switzerland - Netherite - 6597
+  - 🇨🇭 Switzerland - Netherite - 9285
+  - 🇩🇪 Germany - Netherite - 6996
+  - 🇩🇪 Germany - Netherite - 7788
+  - 🇩🇪 Germany - Netherite - 8788
+  - 🇫🇮 Finland - Netherite - 1847
+  - 🇫🇮 Finland - Netherite - 4504
+  - 🇫🇮 Finland - Netherite - 4702
+  - 🇫🇮 Finland - Netherite - 4816
+  - 🇫🇷 France - Netherite - 5591
+  - 🇬🇧 United Kingdom - Netherite - 4152
+  - 🇬🇧 United Kingdom - Netherite - 4203
+  - 🇬🇧 United Kingdom - Netherite - 4855
+  - 🇭🇰 Hong Kong SAR China - Netherite - 5643
+  - 🇮🇹 Italy - Netherite - 2706
+  - 🇮🇹 Italy - Netherite - 4311
+  - 🇮🇹 Italy - Netherite - 5086
+  - 🇮🇹 Italy - Netherite - 6074
+  - 🇮🇹 Italy - Netherite - 6631
+  - 🇮🇹 Italy - Netherite - 6756
+  - 🇮🇹 Italy - Netherite - 7571
+  - 🇮🇹 Italy - Netherite - 7726
+  - 🇮🇹 Italy - Netherite - 9691
+  - 🇱🇧 Lebanon - Netherite - 6405
+  - 🇱🇻 Latvia - Netherite - 2230
+  - 🇱🇻 Latvia - Netherite - 9257
+  - 🇳🇱 Netherlands - Netherite - 1021
+  - 🇳🇱 Netherlands - Netherite - 1786
+  - 🇳🇱 Netherlands - Netherite - 2710
+  - 🇳🇱 Netherlands - Netherite - 2828
+  - 🇳🇱 Netherlands - Netherite - 3293
+  - 🇳🇱 Netherlands - Netherite - 3431
+  - 🇳🇱 Netherlands - Netherite - 4197
+  - 🇳🇱 Netherlands - Netherite - 4443
+  - 🇳🇱 Netherlands - Netherite - 5633
+  - 🇳🇱 Netherlands - Netherite - 5967
+  - 🇳🇱 Netherlands - Netherite - 6593
+  - 🇳🇱 Netherlands - Netherite - 6634
+  - 🇳🇱 Netherlands - Netherite - 7058
+  - 🇳🇱 Netherlands - Netherite - 7310
+  - 🇳🇱 Netherlands - Netherite - 7576
+  - 🇳🇱 Netherlands - Netherite - 8481
+  - 🇳🇱 Netherlands - Netherite - 8940
+  - 🇳🇱 Netherlands - Netherite - 9466
+  - 🇵🇱 Poland - Netherite - 2110
+  - 🇵🇱 Poland - Netherite - 3157
+  - 🇵🇱 Poland - Netherite - 3451
+  - 🇵🇱 Poland - Netherite - 5886
+  - 🇵🇱 Poland - Netherite - 6216
+  - 🇵🇱 Poland - Netherite - 9335
+  - 🇷🇺 Russia - Netherite - 8298
+  - 🇸🇪 Sweden - Netherite - 8105
+  - 🇸🇪 Sweden - Netherite - 8286
+  - 🇸🇪 Sweden - Netherite - 8974
+  - 🇺🇸 United States - Netherite - 1299
+  - 🇺🇸 United States - Netherite - 1362
+  - 🇺🇸 United States - Netherite - 2561
+  - 🇺🇸 United States - Netherite - 3526
+  - 🇺🇸 United States - Netherite - 4351
+  - 🇺🇸 United States - Netherite - 6808
+  - 🇺🇸 United States - Netherite - 8381
+  - 🇺🇸 United States - Netherite - 8688
+  - 🇺🇸 United States - Netherite - 9017
+  - 🇺🇸 United States - Netherite - 9202
 rules:
 - MATCH,PROXY

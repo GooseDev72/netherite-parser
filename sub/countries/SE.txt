@@ -1,8 +1,6 @@
-# 🪨 Netherite Parser | 6 нод | фильтр по Sweden
+# 🪨 Netherite Parser | 4 нод | фильтр по Sweden
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://4016fe99-668f-40ca-bdf6-5d12e75ebb6b@88.216.214.255:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=se.zainet.tech&fp=firefox&pbk=C7c9W3COhLMvGQ8WzGwqvULK1ua_K17nDzTDWbE-xGE&sid=54a55c80ed16f17b#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%201171
-vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.130.34:443?security=reality&encryption=none&sni=push.shiftsforge.com&fp=firefox&pbk=EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI&sid=349f9f0a3b3c50ea&type=grpc&serviceName=stats.v1.MetricsService#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%202572
-vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@82.202.139.118:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fi2.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%203186
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%208906
-vmess://eyJ2IjoiMiIsImFkZCI6IjYyLjkzLjE2Ni4xODQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDQzOTAiLCJwcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDQzOTAifQ==
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@5.59.206.76:8445?sni=edge-ru8.dataload-cdn.ru#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%205572
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%202531
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&fp=ios&type=grpc&serviceName=138-124-86-230-sslip-io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%208032
+vmess://eyJ2IjoiMiIsImFkZCI6IjYyLjkzLjE2Ni4xODQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDczMjMiLCJwcyI6IvCfh7jwn4eqIFN3ZWRlbiAtIE5ldGhlcml0ZSAtIDczMjMifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%201308
