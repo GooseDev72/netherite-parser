@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Estonia
+# 🪨 Netherite Parser | 3 нод | фильтр по Estonia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?security=reality&encryption=none&sni=sub3.newvpnsubscribe.cfd&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&type=xhttp&mode=packet-up#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%205628
+vless://d71eb39e-959f-4f66-a97c-7db8a0c96bbe@164.37.206.69:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=est.srv.hiddenmedia.pw&fp=qq&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%204421
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.142.137:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=frames.larchstatic.com&fp=firefox&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%209945
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?sni=ex.physics.rest&alpn=h3#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%207511

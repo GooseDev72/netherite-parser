@@ -1,3 +1,3 @@
 # 🪨 Netherite Parser | 1 нод | фильтр по Lithuania
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://c0742f77-5495-43bf-b007-88d368774d7c@88.119.176.49:443?sni=litual3.harcho.shop#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20-%20Netherite%20-%204905
+vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@5.199.171.198:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=lt.glassgrove.cloud&fp=firefox&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20-%20Netherite%20-%207559

@@ -1,6 +1,3 @@
-# 🪨 Netherite Parser | 4 нод | фильтр по ws
+# 🪨 Netherite Parser | 1 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&encryption=none&sni=sw-api.telemetryapi.org&fp=qq&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202291
-vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&encryption=none&sni=sw-api.telemetryapi.org&fp=qq&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205947
-vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&encryption=none&sni=sw-api.telemetryapi.org&fp=ios&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%207253
-vless://48cfe81c-3f0b-457f-b740-fbbfc6f679aa@45.135.235.255:443?security=tls&encryption=none&sni=worker3.jegakey970.workers.dev&fp=firefox&type=ws&path=%2F&host=worker3.jegakey970.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202020
+vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&encryption=none&sni=sw-api.telemetryapi.org&fp=qq&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203271
