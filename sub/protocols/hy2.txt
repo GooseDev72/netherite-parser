@@ -1,11 +1,13 @@
-# 🪨 Netherite Parser | 9 нод | фильтр по HY2
+# 🪨 Netherite Parser | 11 нод | фильтр по HY2
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203161
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?sni=ex.physics.rest&alpn=h3#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%207511
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%201314
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%202004
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%202901
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%203597
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%207720
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201583
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%203633
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%202652
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%203784
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%204327
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%205105
+hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20-%20Netherite%20-%207116
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%207879
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209751
+hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com:443?sni=9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%206539
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20-%20Netherite%20-%202805
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204335
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@47.85.173.222:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206398

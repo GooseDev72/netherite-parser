@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по ws
+# 🪨 Netherite Parser | 2 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?security=tls&encryption=none&sni=sw-api.telemetryapi.org&fp=qq&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203271
+vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?security=tls&encryption=none&sni=hw8.iranichergh.com.&fp=firefox&type=ws&host=hw8.iranichergh.com.#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201000
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?security=tls&encryption=none&sni=data.plumstatic.com&type=ws&path=%2Fws#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%202626
