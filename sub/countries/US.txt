@@ -1,18 +1,23 @@
-# 🪨 Netherite Parser | 16 нод | фильтр по United States
+# 🪨 Netherite Parser | 21 нод | фильтр по United States
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201873
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.168:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204249
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=firefox&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%205866
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%205902
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201113
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEWlJ5NFEzUUgwalVHZktGbDJqRENa@138.197.89.234:28960#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201967
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@40.160.86.43:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202537
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203256
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204153
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204474
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%205282
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg@38.99.82.34:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206228
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206474
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206495
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204335
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@47.85.173.222:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206398
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@194.87.47.165:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202438
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@72.56.99.67:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203412
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@84.32.59.139:8443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203688
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@117.55.231.208:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203764
+vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@5.180.145.32:2443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fr1.hys.braidx.tech&fp=firefox&pbk=GIdUDm_mdepVu66icsn97L4ZTe5DAIMY7LMDHFLDi28&sid=f9d30e73ee32e6fa#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204215
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.202:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204280
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?security=tls&encryption=none&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&fp=edge#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204482
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.157.30.2:8443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204681
+vless://2c366360-0333-4738-9423-6d5b378e3594@23.227.38.142:443?security=tls&encryption=none&sni=uua01.gg9901.uk&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206359
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@193.36.38.135:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207215
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207380
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@70.34.214.205:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208980
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.86.105.183:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209383
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202440
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ@108.181.88.2:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203463
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%205848
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207228
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207635
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209027
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201315
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@47.85.173.222:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209214

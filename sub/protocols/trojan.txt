@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по TROJAN
+# 🪨 Netherite Parser | 3 нод | фильтр по TROJAN
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-trojan://Gg5snHQEs98NHtcDVuv7AfAKLzE2Zhxt@64.188.107.131:8443?security=tls&sni=flf.serverstats.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209656
+trojan://ZdsxYehy1ZM-t3Fy-9u8NhYcBN6dHtVa@2.26.178.246:8443?security=tls&sni=node44.overcdn.ru&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209584
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top&type=ws&path=%2Fimages#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%206743
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@ronaldo-quits-football.xrent.cloud:10456?security=tls&sni=it.quickgo.cc&fp=firefox&alpn=h2%2Chttp%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%208647

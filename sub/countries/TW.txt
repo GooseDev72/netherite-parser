@@ -1,3 +1,3 @@
 # 🪨 Netherite Parser | 1 нод | фильтр по Taiwan
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20-%20Netherite%20-%202805
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20-%20Netherite%20-%201317

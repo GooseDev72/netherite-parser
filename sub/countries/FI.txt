@@ -1,7 +1,5 @@
-# 🪨 Netherite Parser | 5 нод | фильтр по Finland
+# 🪨 Netherite Parser | 3 нод | фильтр по Finland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@31.77.138.5:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fi1.setlocation.top&fp=firefox&pbk=A_h5ecRXxMPMJwSqT3Wzcs93TZrRmv1Wkb-9daHzngU&sid=8223daaa6d035100#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%201731
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@pics.plumstatic.com:443?security=tls&encryption=none&sni=pics.plumstatic.com&fp=chrome&alpn=h2&type=xhttp&path=%2Fxh&host=pics.plumstatic.com&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202834
-vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@31.77.138.5:8443?security=reality&encryption=none&sni=fi1.setlocation.top&fp=firefox&pbk=_vM-bkfP3LPoYxXcsg7xvvbmohVc_8lE4g1k2M1AzgA&sid=f0a8d9cb118ebeac&type=xhttp&path=%2F5df89ea05d2a#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205053
-trojan://Gg5snHQEs98NHtcDVuv7AfAKLzE2Zhxt@64.188.107.131:8443?security=tls&sni=flf.serverstats.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209656
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%207485
+vless://bce0bca0-e75a-466c-b660-911a0f656586@132.243.163.170:443?security=reality&encryption=none&sni=eee8a4x.fi21.hopnode.icu&fp=firefox&pbk=qgJ-7beRZgE3u6V-l9WskDgZEuhw0lt0ElMZjgz8aSI&sid=cfc1e7bfa83a72c5&type=xhttp&path=%2Faefb7da4f42a#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204705
+vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&encryption=none&sni=rowan-quay.cdn.cachefleet.com&fp=chrome&type=grpc&serviceName=01ef4cdceb3b3439&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204991
+ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%207866

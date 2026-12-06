@@ -1,4 +1,13 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по ws
+# 🪨 Netherite Parser | 11 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?security=tls&encryption=none&sni=hw8.iranichergh.com.&fp=firefox&type=ws&host=hw8.iranichergh.com.#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201000
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?security=tls&encryption=none&sni=data.plumstatic.com&type=ws&path=%2Fws#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%202626
+vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?security=tls&encryption=none&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20-%20Netherite%20-%207803
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@194.87.47.165:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202438
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@72.56.99.67:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203412
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@84.32.59.139:8443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203688
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@117.55.231.208:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203764
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.157.30.2:8443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204681
+vless://2c366360-0333-4738-9423-6d5b378e3594@23.227.38.142:443?security=tls&encryption=none&sni=uua01.gg9901.uk&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206359
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@193.36.38.135:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207215
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@70.34.214.205:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208980
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.86.105.183:443?security=tls&encryption=none&sni=eeeccc.ttttlefjljl.xyz&fp=firefox&type=ws&path=%2Fimages#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209383
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top&type=ws&path=%2Fimages#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%206743
