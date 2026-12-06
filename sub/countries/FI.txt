@@ -1,5 +1,6 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по Finland
+# 🪨 Netherite Parser | 4 нод | фильтр по Finland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://bce0bca0-e75a-466c-b660-911a0f656586@132.243.163.170:443?security=reality&encryption=none&sni=eee8a4x.fi21.hopnode.icu&fp=firefox&pbk=qgJ-7beRZgE3u6V-l9WskDgZEuhw0lt0ElMZjgz8aSI&sid=cfc1e7bfa83a72c5&type=xhttp&path=%2Faefb7da4f42a#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204705
-vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&encryption=none&sni=rowan-quay.cdn.cachefleet.com&fp=chrome&type=grpc&serviceName=01ef4cdceb3b3439&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204991
-ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%207866
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204933
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@85.209.129.88:48291?security=reality&encryption=none&sni=sub4.newvpnsubscribe.cfd&pbk=8KvoPo74Y7G3V5nBsebZaXKyFQCZ7XpyE4gL0PeGB0c&sid=ed2356&type=xhttp&path=%2F&mode=packet-up#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%206466
+trojan://hds0k65m3GpUU4mD0sYoscqPXwR8yqon@64.188.107.131:8443?security=tls&sni=flf.serverstats.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209993
+hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202816

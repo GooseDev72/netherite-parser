@@ -1,3 +1,3 @@
 # 🪨 Netherite Parser | 1 нод | фильтр по Singapore
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com:443?sni=9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%206539
+vless://e3f0c894-0f76-4683-a751-6a93da8fd14d@206.206.78.36:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ&sid=133a3f10a1581047#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%205561
