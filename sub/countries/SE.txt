@@ -1,5 +1,5 @@
 # 🪨 Netherite Parser | 3 нод | фильтр по Sweden
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://2ad7f419-3c7a-48a7-b9e8-e57bc8746dd0@at-serv.maxleshax.icu:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=at-serv.maxleshax.icu&fp=firefox&pbk=HYewmAW6XnrKcccFJCzBa0YsfxZ3WVvbB45im6XGcTA&sid=6472e7f8d4798e74#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%204145
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%204925
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%206644
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&fp=ios&type=grpc&serviceName=138-124-86-230-sslip-io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%203143
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%203590
+vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=brointelengence.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%205190

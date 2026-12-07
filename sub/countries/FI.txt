@@ -1,6 +1,5 @@
-# 🪨 Netherite Parser | 4 нод | фильтр по Finland
+# 🪨 Netherite Parser | 3 нод | фильтр по Finland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204933
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@85.209.129.88:48291?security=reality&encryption=none&sni=sub4.newvpnsubscribe.cfd&pbk=8KvoPo74Y7G3V5nBsebZaXKyFQCZ7XpyE4gL0PeGB0c&sid=ed2356&type=xhttp&path=%2F&mode=packet-up#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%206466
-trojan://hds0k65m3GpUU4mD0sYoscqPXwR8yqon@64.188.107.131:8443?security=tls&sni=flf.serverstats.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209993
-hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202816
+vless://cdfec011-66ee-4b1e-ace6-c8a73eced29b@2.27.26.145:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=aq-1.global-cdn.org&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%201234
+vless://f4076b79-608d-42ee-a58b-746f721bac13@31.76.50.40:443?security=reality&encryption=none&sni=nuhaibeb.online&fp=firefox&pbk=acI49zqoeDsajhT0P_LAzsbKNPFItF4JECUrdrsMGg0&sid=a4f8c2e9b1d703a6&type=xhttp&path=%2Fcdn-15183953&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%201788
+vless://2b884bbc-5674-4360-a782-62189b5ec314@2.27.26.145:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=aq-1.global-cdn.org&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205751

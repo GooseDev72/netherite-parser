@@ -1,5 +1,5 @@
 # 🪨 Netherite Parser | 3 нод | фильтр по Switzerland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%202372
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.190.215.12:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%203241
-hysteria2://8d5577db-58b9-47fc-bae3-f40c31be59e9@shh.netgridflow.com:443?sni=shh.netgridflow.com&alpn=h3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%203513
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.190.215.12:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%202229
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%208374
+vmess://eyJ2IjoiMiIsImFkZCI6IjE4Ni4xOTAuMjE1LjQiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh6jwn4etIFN3aXR6ZXJsYW5kIC0gTmV0aGVyaXRlIC0gMTY5NCIsInBzIjoi8J+HqPCfh60gU3dpdHplcmxhbmQgLSBOZXRoZXJpdGUgLSAxNjk0In0=

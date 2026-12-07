@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Latvia
+# 🪨 Netherite Parser | 3 нод | фильтр по Latvia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://8d5577db-58b9-47fc-bae3-f40c31be59e9@lvhy.netgridflow.com:443?sni=lvhy.netgridflow.com&alpn=h3#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%209146
+vless://4e9c44d1-2bb1-4086-97fd-d9fe83d0ad86@185.81.129.99:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=lv08.conversiyalive.org&fp=firefox&pbk=WC6mSGzS4ZJUMGt-UURml-SqsREerUy2PrgeYt4wdEc&sid=5f25cd36b90496d6#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%204489
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=random&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%205878
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%208073
