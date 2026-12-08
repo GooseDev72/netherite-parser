@@ -1,4 +1,4 @@
 # 🪨 Netherite Parser | 2 нод | фильтр по Latvia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%206683
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fi-sn.shelter-vpn.site&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%207885
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&allowInsecure=1&packetEncoding=none#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%202650
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%205855
