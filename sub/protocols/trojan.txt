@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по TROJAN
+# 🪨 Netherite Parser | 3 нод | фильтр по TROJAN
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-trojan://hds0k65m3GpUU4mD0sYoscqPXwR8yqon@64.188.107.131:8443?security=tls&sni=flf.serverstats.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209993
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202913
+trojan://YkfEF3cDU7EWS0vgzq_j9g3DnxQeVRaF@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205273
+trojan://c4XFYjYWpHR90dTH5rPzWy5EuKMPoN2U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209097

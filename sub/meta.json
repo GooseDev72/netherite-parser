@@ -1,29 +1,29 @@
 {
   "mihomo_ver": "xray-fallback: Xray 26.11.9 (Xray, Penetrates Everything.) 676eaf6 (go1.27.3 linux/amd64)",
   "xray_ver": "Xray 26.11.9 (Xray, Penetrates Everything.) 676eaf6 (go1.27.3 linux/amd64)",
-  "total_cfg": 3043,
-  "total_parsed_cfg": 2983,
-  "total_merged_cfg": 166,
-  "total_dead_cfg": 89,
-  "total_xray_cfg": 72,
-  "total_mihomo_cfg": 68,
-  "total_vless_cfg": 32,
-  "total_ss_cfg": 27,
-  "total_trojan_cfg": 0,
-  "total_vmess_cfg": 1,
-  "total_hy2_cfg": 8,
+  "total_cfg": 2986,
+  "total_parsed_cfg": 2922,
+  "total_merged_cfg": 261,
+  "total_dead_cfg": 152,
+  "total_xray_cfg": 104,
+  "total_mihomo_cfg": 106,
+  "total_vless_cfg": 67,
+  "total_ss_cfg": 25,
+  "total_trojan_cfg": 3,
+  "total_vmess_cfg": 0,
+  "total_hy2_cfg": 11,
   "mihomo_compatible": {
-    "vless": 32,
-    "vmess": 1,
-    "trojan": 0,
-    "ss": 27,
-    "hy2": 8
+    "vless": 67,
+    "vmess": 0,
+    "trojan": 3,
+    "ss": 25,
+    "hy2": 11
   },
   "xray_compatible": {
-    "vless": 35,
-    "vmess": 1,
-    "trojan": 0,
-    "ss": 28,
-    "hy2": 8
+    "vless": 65,
+    "vmess": 0,
+    "trojan": 3,
+    "ss": 25,
+    "hy2": 11
   }
 }

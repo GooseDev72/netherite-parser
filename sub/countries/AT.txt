@@ -1,4 +1,4 @@
 # 🪨 Netherite Parser | 2 нод | фильтр по Austria
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.9:19999#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%208673
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%209697
+vless://77b958fe-a83f-416d-97c6-0db330a0ce01@109.120.152.159:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=h6a3t9wk2p.kaspers.icu&fp=firefox&pbk=hfO1slbI_QXgd5X0k1yK2Ptmdb6p1TgkUEVq8VCQgD8#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%201783
+vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?security=tls&encryption=none&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20-%20Netherite%20-%202384
