@@ -1,4 +1,6 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по Latvia
+# 🪨 Netherite Parser | 4 нод | фильтр по Latvia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&allowInsecure=1&packetEncoding=none#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%202650
-vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%205855
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&allowInsecure=1&packetEncoding=none#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%201983
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%204649
+vless://a8dffcbf-d83e-4711-8694-3a865c39704f@185.135.86.18:8448?security=reality&encryption=none&sni=ozon.ru&fp=chrome&pbk=vhTlmSHLi7hjxkPkCAPcjRznw360gDEQzoZAXNRMGgQ&sid=0777cc615cfb5d0a&type=xhttp&path=%2Fstatic%2Fapp%2Fv3&mode=stream-one#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%204701
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20-%20Netherite%20-%207689

@@ -1,6 +1,5 @@
-# 🪨 Netherite Parser | 4 нод | фильтр по Switzerland
+# 🪨 Netherite Parser | 3 нод | фильтр по Switzerland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:2087?security=reality&encryption=none&flow=xtls-rprx-vision&sni=tse1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%204221
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.190.215.12:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%207978
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%208053
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?security=reality&encryption=none&sni=yandex.ru&fp=chrome&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&type=xhttp&path=%2F&mode=auto#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%208614
+vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?security=reality&encryption=none&sni=yandex.ru&fp=chrome&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77&type=xhttp&path=%2F&mode=auto#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%201961
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@186.190.215.12:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%208200
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Netherite%20-%208733
