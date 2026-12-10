@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Austria
+# 🪨 Netherite Parser | 3 нод | фильтр по Austria
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://e31b930a-6d13-44aa-8694-4402cdd8c060@aus21.enterquality.online:2443?security=tls&encryption=none&flow=xtls-rprx-vision&sni=aus21.enterquality.online&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%206917
+vless://7f5d451c-a8cb-44b1-80cf-ea33f9f79885@189.74.115.13:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%201264
+vless://b7041ebe-3741-40ff-ab3b-882938e5bf66@5.182.5.80:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=at1.larchdock.com&fp=firefox&pbk=63D63uoIt26NFMp2S6vJ5_FYBRqN7Ukl3BvzqmwX2GY&sid=ebcb853440f99832#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%202378
+vless://3fd25ede-2a62-4f5b-998b-94b0f548cb02@189.74.115.13:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%207210

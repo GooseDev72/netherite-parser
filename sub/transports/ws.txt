@@ -1,3 +1,6 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по ws
+# 🪨 Netherite Parser | 4 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://6b9abde8-3909-4705-9408-a445af4143cc@154.197.64.252:443?security=tls&encryption=none&sni=worker3.haleya4394.workers.dev&fp=firefox&packetEncoding=xudp&type=ws&path=%2FJVfQVSkS4J96MY2Y&host=worker3.haleya4394.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207863
+vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?security=tls&encryption=none&sni=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV&fp=chrome&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchrome&host=mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%204602
+vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?security=tls&encryption=none&sni=mhox6xz96zge3qv5hisufj9b.pages.dev&fp=chrome&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchromefp%3Dchrome&host=mhox6xz96zge3qv5hisufj9b.pages.dev#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%207460
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&encryption=none&sni=d.nehtar.ru&fp=chrome&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&host=d.nehtar.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%203149
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?security=tls&encryption=none&sni=baza221.wba-pn.ru&fp=random&type=ws&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209531
