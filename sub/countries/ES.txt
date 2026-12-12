@@ -1,5 +1,3 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по Spain
+# 🪨 Netherite Parser | 1 нод | фильтр по Spain
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@h8wfq9h89fqwhq8wf9.datahubfiles.com:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66&spx=%2F#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%201482
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-f9q8w7h-0qw9ef8.datahubfiles.com:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f&spx=%2F#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%202648
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@b.webcraft-lab.org:9447?security=reality&encryption=none&sni=b.webcraft-lab.org&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&host=b.webcraft-lab.org#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%206363
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?security=reality&encryption=none&sni=www.apple.com&fp=chrome&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&sid=385366c80310403d#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%206231

@@ -1,15 +1,14 @@
-# 🪨 Netherite Parser | 13 нод | фильтр по HY2
+# 🪨 Netherite Parser | 12 нод | фильтр по HY2
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://9ee33b58-056f-403a-bca7-4949d8fd0e36@de.masikvpn.lol:443?sni=buketmoi.online&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205286
-hysteria2://%2FePbb0p3SYbaNNNHIaV%2Bf9jineCeAv0h@n-eu-kdcs.cedarloopsync.com:8444?sni=n-eu-kdcs.cedarloopsync.com&obfs=salamander&obfs-password=sKt8jyHeuoAfPlYZqNqULtZAknPZatHF#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%206185
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208050
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209694
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?sni=proxy.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209861
-hysteria2://ffd1e61f-f959-4507-89f0-4efd7568de8c@94.183.170.100:443?sni=w2y31bt.codyone.ru#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%206971
-hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209686
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%205620
-hysteria2://ref633dCCNY_fb78e1c4%3Afb78e1c4-4d3d-4750-b73a-3c125511e1c8@194.180.174.129:8477?sni=svoboda17.bystriynet.online&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%208607
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201762
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204771
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@sin1.nihaoschool.space:443?sni=sin1.nihaoschool.space#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20-%20Netherite%20-%205281
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?sni=img.chesslore.wiki&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202438
+hysteria2://z%2FyIxn3sBV03PkAxbnX8rg%3D%3D@137.131.177.121:20000?sni=hy2-br.whuiy.xyz&obfs=salamander&obfs-password=z%2FyIxn3sBV03PkAxbnX8rg%3D%3D#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%20-%20Netherite%20-%201604
+hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205841
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%206209
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@168.113.142.28:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Netherite%20-%202760
+hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%202791
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%209670
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%209750
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201688
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204690
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%207858
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208810
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209587

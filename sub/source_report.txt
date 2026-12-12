@@ -5,45 +5,43 @@ passed = published in at least one subscription after both probes; unique = cred
 
 source                 raw  parsed  unique   alive  passed  note
 ------------------------------------------------------------------------------
-subscription_defa…      62      62      13      10      10  76.9% yield
-sigridforum            154     151      11      10      10  90.9% yield
-Europe_part1_sub        19      10       9       9       9  100.0% yield
-gold_b64                40      40      12      10       8  66.7% yield
-clean                   43      43      13       8       8  61.5% yield
-shadowrocket            19      19      12       8       8  66.7% yield
-non_ru                  95      95      10       8       8  80.0% yield
-vless_b64               64      64      11      11       7  63.6% yield
-SSTime                 413     409      13       8       7  53.8% yield
-vless_universal        101     101      11       7       7  63.6% yield
-fast_b64                99      99      11       6       6  54.5% yield
-ru_white_all_WHITE     150     150       6       6       6  100.0% yield
-CH                      54      54       9       6       5  55.6% yield
-FI                       0       0       9       6       5  error: http 404 Not Found
-FI                      48      47       9       6       5  55.6% yield
-SE                       0       0       9       6       5  error: http 404 Not Found
-SE                      79      78       9       6       5  55.6% yield
-Finland                  3       3       8       3       2  25.0% yield
-Finland                135     111       8       3       2  25.0% yield
-tg_b64                  36      36       4       3       2  50.0% yield
-EE                      18      18       5       2       2  40.0% yield
-LV                      15      15       3       1       1  33.3% yield
+non_ru                  52      52      12      11      11  91.7% yield
+sigridforum             26      26      11      11      10  90.9% yield
+Europe_part1_sub        25      13      13      10      10  76.9% yield
+ru_white_all_WHITE     179     179      11      11       9  81.8% yield
+SSTime                 372     372      11       9       9  81.8% yield
+shadowrocket            15      15      12       9       8  66.7% yield
+clean                   21      21      13       8       8  61.5% yield
+vless_universal         75      75      13       6       6  46.2% yield
+FI                       0       0      11       7       4  error: http 404 Not Found
+FI                      39      38      11       7       4  36.4% yield
+SE                       0       0       9       7       4  error: http 404 Not Found
+SE                      59      58       9       7       4  44.4% yield
+vless_b64               45      45      11      10       3  27.3% yield
+fast_b64                95      95       4       4       3  75.0% yield
+gold_b64                32      32       9       3       3  33.3% yield
+CH                      67      67       8       3       3  37.5% yield
+tg_b64                  13      13       9       5       2  22.2% yield
 Latvia                   1       1       1       1       1  100.0% yield
-Asia_part1_sub           1       1       1       1       0  0.0% yield
-FreeCFGHub1             44      44       8       0       0  0.0% yield
-telegram               556     556       5       0       0  0.0% yield
-mautp4m7               240     240       3       0       0  0.0% yield
-VPN-cat                143     135       2       0       0  0.0% yield
-cjnha04a               120     120       2       0       0  0.0% yield
-subs                    25      25       2       0       0  0.0% yield
-okeania_auto             1       1       1       0       0  0.0% yield
-vpn                     69      61       1       0       0  0.0% yield
+EE                      17      17      11       1       0  0.0% yield
+Finland                  2       2      10       1       0  0.0% yield
+Finland                139     115      10       1       0  0.0% yield
+Asia_part1_sub           4       3       2       1       0  0.0% yield
+WlSubPiz                31      31      12       0       0  0.0% yield
+VPN-cat                143     135      11       0       0  0.0% yield
+cjnha04a               120     120      10       0       0  0.0% yield
+LV                      13      13       9       0       0  0.0% yield
+mautp4m7               240     240       9       0       0  0.0% yield
+vpn                     69      61       8       0       0  0.0% yield
+telegram               542     542       7       0       0  0.0% yield
+FreeCFGHub1             44      44       5       0       0  0.0% yield
+subs                    25      25       5       0       0  0.0% yield
 DE                       0       0       0       0       0  error: http 404 Not Found
 FR                       0       0       0       0       0  error: http 404 Not Found
 NL                       0       0       0       0       0  error: http 404 Not Found
-Other_part1_sub          1       0       0       0       0  empty or not a subscription
-Russia_part1_sub         0       0       0       0       0  error: http 404 Not Found
+Other_part1_sub          0       0       0       0       0  error: http 404 Not Found
+Russia_part1_sub         1       0       0       0       0  empty or not a subscription
 US                       0       0       0       0       0  error: http 404 Not Found
-WlSubPiz                 0       0       0       0       0  error: http 429 Too Many Requests
 aeryxvpn                 0       0       0       0       0  empty or not a subscription
 all                      0       0       0       0       0  error: http 404 Not Found
 de                       0       0       0       0       0  error: http 404 Not Found
@@ -51,17 +49,19 @@ fi                       0       0       0       0       0  error: http 404 Not 
 for-russia               0       0       0       0       0  error: error sending request for url (https://vpnkeys.me/sub/incy/for-russia)
 gb                       0       0       0       0       0  error: http 404 Not Found
 nl                       0       0       0       0       0  error: http 404 Not Found
+okeania_auto             1       1       0       0       0  duplicate of an earlier source
 pl                       0       0       0       0       0  error: http 404 Not Found
 se                       0       0       0       0       0  error: http 404 Not Found
+subscription_defa…       0       0       0       0       0  empty or not a subscription
 
 Most useful sources (by published nodes):
-  1. subscription_default — 10 passed (10 answered, 76.9% yield)
-  2. sigridforum — 10 passed (10 answered, 90.9% yield)
-  3. Europe_part1_sub — 9 passed (9 answered, 100.0% yield)
-  4. gold_b64 — 8 passed (10 answered, 66.7% yield)
-  5. clean — 8 passed (8 answered, 61.5% yield)
-  6. shadowrocket — 8 passed (8 answered, 66.7% yield)
-  7. non_ru — 8 passed (8 answered, 80.0% yield)
-  8. vless_b64 — 7 passed (11 answered, 63.6% yield)
-  9. SSTime — 7 passed (8 answered, 53.8% yield)
-  10. vless_universal — 7 passed (7 answered, 63.6% yield)
+  1. non_ru — 11 passed (11 answered, 91.7% yield)
+  2. sigridforum — 10 passed (11 answered, 90.9% yield)
+  3. Europe_part1_sub — 10 passed (10 answered, 76.9% yield)
+  4. ru_white_all_WHITE — 9 passed (11 answered, 81.8% yield)
+  5. SSTime — 9 passed (9 answered, 81.8% yield)
+  6. shadowrocket — 8 passed (9 answered, 66.7% yield)
+  7. clean — 8 passed (8 answered, 61.5% yield)
+  8. vless_universal — 6 passed (6 answered, 46.2% yield)
+  9. FI — 4 passed (7 answered, 36.4% yield)
+  10. FI — 4 passed (7 answered, 36.4% yield)
