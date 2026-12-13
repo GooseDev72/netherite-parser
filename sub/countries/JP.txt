@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Japan
+# 🪨 Netherite Parser | 2 нод | фильтр по Japan
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://1666cdd5-b83f-4dfd-bc46-3af4325e5d87@23.175.24.80:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&pbk=Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE&sid=9c29d5bf24cadfba#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20-%20Netherite%20-%204914
+vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&sid=9b395e284c122848#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20-%20Netherite%20-%201413
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjYWM0MzQ3NmNiMTU0MmE0ODMwMjUwNDQ0MTI4Yjg2Mw@jp-telegram-khp25-viber-09773510813.premiumx.giize.com:1080#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20-%20Netherite%20-%201024

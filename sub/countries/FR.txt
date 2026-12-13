@@ -1,4 +1,6 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по France
+# 🪨 Netherite Parser | 4 нод | фильтр по France
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://9d4471f8-9fb9-4d96-96d8-7ae5f17d098b@38.180.154.151:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fr2.nfnpx.online&fp=firefox&pbk=HlVA72IcquHgtVxW5zOgGZgZ5g-Lcam_BAuwzgWtGzU&sid=727925419f61954b#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%201987
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&packetEncoding=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%206983
+vless://9a97725d-12f6-4b67-9153-37d7130799f7@177.1.187.228:8443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=partners.gosuslugi.ru&fp=firefox&pbk=8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%201009
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&fp=chrome&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&headerType=none#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%204467
+vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%206118
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@leviko-fr4843.shopingggg.ir:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20-%20Netherite%20-%202304
