@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Lithuania
+# 🪨 Netherite Parser | 3 нод | фильтр по Lithuania
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://0b110f66-791c-4cf3-8c7b-a47bec212848@78.159.246.34:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=lts.xanka.best&fp=firefox&pbk=dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs&sid=d9128e746fe61e20#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20-%20Netherite%20-%204450
+vless://bfe9575f-c70f-41d4-83d1-941712b1e802@aaa.hisan.space:844?security=reality&encryption=none&sni=www.booking.com&fp=firefox&pbk=ikKnBJfcuPy1U0O3Cb71zv_G1liM5QcAYhR10A0Ech0&sid=0f00666a&type=grpc&serviceName=vless-grpc&mode=gun#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20-%20Netherite%20-%207124
+vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@195.123.210.147:443?security=tls&encryption=none&sni=vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev&type=ws&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%203871
+hysteria2://bfe9575f-c70f-41d4-83d1-941712b1e802@aaa.hisan.space:443?sni=aaa.hisan.space&fm=%7B%22quicParams%22%3A%7B%22debug%22%3Afalse%2C%22congestion%22%3A%22bbr%22%7D%7D#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20-%20Netherite%20-%208660

@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Spain
+# 🪨 Netherite Parser | 3 нод | фильтр по Spain
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?security=reality&encryption=none&sni=www.apple.com&fp=chrome&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&sid=385366c80310403d#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%206231
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%205073
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%208845
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%209274
