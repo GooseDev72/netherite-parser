@@ -1,4 +1,5 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по Singapore
+# 🪨 Netherite Parser | 3 нод | фильтр по Singapore
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&sid=147ee475565ba91c#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%203942
-hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%208774
+vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=firefox&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&sid=e148f71a25c7f167#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%203135
+hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%208756
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%208939
