@@ -1,5 +1,7 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по Finland
+# 🪨 Netherite Parser | 5 нод | фильтр по Finland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://9f195b92-1122-51ce-84de-13f339786fed@109.172.54.170:8443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=fi.illusion-vpn.ru&pbk=4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc&sid=36a7c1d53916950c#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204768
-vless://68015e8f-7a89-458d-88e0-fb31d607c3e0@95.216.27.15:2054?security=reality&encryption=none&sni=www.google.com&fp=firefox&pbk=Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM&sid=abc0f18b2c98bc7e#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205010
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205337
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202239
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&path=%2F&host=a7db48c8.adhara.sarl&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202682
+vless://68015e8f-7a89-458d-88e0-fb31d607c3e0@95.216.27.15:2054?security=reality&encryption=none&sni=www.google.com&fp=firefox&pbk=Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM&sid=abc0f18b2c98bc7e#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%206816
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=chrome&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%208206
+vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%208817
