@@ -1,14 +1,13 @@
-# 🪨 Netherite Parser | 12 нод | фильтр по United States
+# 🪨 Netherite Parser | 11 нод | фильтр по United States
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&sid=d5f348390b201e86#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201425
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202554
-vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&encryption=none&sni=www.oracle.com&fp=firefox&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203887
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.128.66.32:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201478
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@40.160.86.43:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201685
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203833
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204504
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ@108.181.88.2:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206340
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206597
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%207444
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@92.113.194.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208279
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209694
+vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201466
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@207.210.125.25:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201751
+vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&sid=446efed1ff571486#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%202636
+vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg&sid=d5f348390b201e86#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209703
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201340
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%201414
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.178.169:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203799
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206093
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2eXpjR3hMYWx4MFQ@108.181.88.2:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208219
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.214.215.218:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208762
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@92.113.194.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209364
