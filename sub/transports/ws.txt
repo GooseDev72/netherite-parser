@@ -1,5 +1,4 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по ws
+# 🪨 Netherite Parser | 2 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?security=tls&encryption=none&sni=cedar74.tidecanvas.top&fp=safari&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202334
-vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?security=tls&encryption=none&sni=trx.tools&fp=edge&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fpartner-ddg%2F&host=s677777.autokupol.ru#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209470
-vless://f9817ce9-0df4-4440-b58f-62349e0a2b6c@185.178.208.140:443?security=tls&encryption=none&sni=cubeland.top&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202752
+vless://000d3e3c-52b0-4da0-814b-d85f3e93eea3@metrics.static.re-all.app:443?security=tls&encryption=none&sni=metrics.static.re-all.app&fp=hellosafari_16_0&alpn=http%2F1.1&type=ws&path=%2Fgateway%2Fv1%2Fws%2Ff86944d73b8610f196304d9aaacb9a55#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202161
+vless://c15b96f7-207a-4cc7-96f2-9876aedb4d82@dagbuilder.org:443?security=tls&encryption=none&sni=dagbuilder.org&fp=qq&alpn=http%2F1.1&type=ws&path=%2Fwf-2e20740f8f80#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%208341

@@ -1,5 +1,4 @@
-# 🪨 Netherite Parser | 3 нод | фильтр по TROJAN
+# 🪨 Netherite Parser | 2 нод | фильтр по TROJAN
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202913
-trojan://YkfEF3cDU7EWS0vgzq_j9g3DnxQeVRaF@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205273
-trojan://c4XFYjYWpHR90dTH5rPzWy5EuKMPoN2U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&serviceName=ajv&mode=gun#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209097
+trojan://K-rSyRXE3rSTaBFQZgWENMzmZe1MtdqL@46.33.10.157:8443?security=tls&sni=br.cishosts.org&fp=qq#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%201183
+trojan://K-rSyRXE3rSTaBFQZgWENMzmZe1MtdqL@213.193.252.20:8443?security=tls&sni=britans.cishosts.org&fp=qq#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Netherite%20-%207246

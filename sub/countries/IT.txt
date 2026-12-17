@@ -1,4 +1,5 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по Italy
+# 🪨 Netherite Parser | 3 нод | фильтр по Italy
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Netherite%20-%207678
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Netherite%20-%209690
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.106:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&path=%2F&host=cloudflare.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Netherite%20-%209281
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.90:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Netherite%20-%201335
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@57.131.27.21:8388#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Netherite%20-%202636
