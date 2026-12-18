@@ -1,7 +1,5 @@
-# 🪨 Netherite Parser | 5 нод | фильтр по grpc
+# 🪨 Netherite Parser | 3 нод | фильтр по grpc
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://db9f5fea-f089-4cba-8c14-c0ad84e12d5e@user1.appstop.link:8443?security=reality&encryption=none&sni=user1.appstop.link&fp=firefox&pbk=qwWVzpasDBoJmPK53Rw02cAdbY9ayCwkxA63oeMShQg&sid=2d1d83bf4df4964b&type=grpc&serviceName=stats#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201522
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?security=reality&encryption=none&sni=15b171g.nl7.h1clayd.click&fp=chrome&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&packetEncoding=xudp&type=grpc&serviceName=5b79e8a94241#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209160
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.51:443?security=reality&encryption=none&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&packetEncoding=xudp&type=grpc&serviceName=5b79e8a94241&mode=gun#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209732
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&fp=ios&type=grpc&serviceName=138-124-86-230-sslip-io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%208237
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%209018
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?security=reality&encryption=none&sni=15b171g.nl7.h1clayd.click&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&sid=50a749f0eccb628c&type=grpc&serviceName=5b79e8a94241#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201299
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&fp=ios&type=grpc&serviceName=138-124-86-230-sslip-io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%201429
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&encryption=none&sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&mode=gun#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%201501
