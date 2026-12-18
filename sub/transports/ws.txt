@@ -1,4 +1,5 @@
-# 🪨 Netherite Parser | 2 нод | фильтр по ws
+# 🪨 Netherite Parser | 3 нод | фильтр по ws
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://000d3e3c-52b0-4da0-814b-d85f3e93eea3@metrics.static.re-all.app:443?security=tls&encryption=none&sni=metrics.static.re-all.app&fp=hellosafari_16_0&alpn=http%2F1.1&type=ws&path=%2Fgateway%2Fv1%2Fws%2Ff86944d73b8610f196304d9aaacb9a55#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202161
-vless://c15b96f7-207a-4cc7-96f2-9876aedb4d82@dagbuilder.org:443?security=tls&encryption=none&sni=dagbuilder.org&fp=qq&alpn=http%2F1.1&type=ws&path=%2Fwf-2e20740f8f80#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Netherite%20-%208341
+vless://767b6340-96dc-4aa0-8013-a8af7513d920@brazil.com:2083?security=tls&encryption=none&sni=c7dabe95.proxy-978.pages.dev&fp=random&packetEncoding=xudp&type=ws&path=%2F%3Fed%3D2560&host=c7dabe95.proxy-978.pages.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%205642
+vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?security=tls&encryption=none&sni=worker3.coxiy35895.workers.dev&fp=firefox&packetEncoding=xudp&type=ws&path=%2FNxEvrDKOG7eWhZ20&host=worker3.coxiy35895.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206045
+vmess://eyJ2IjoiMiIsImFkZCI6IjE3Mi4yMzkuMTIzLjI1NCIsInBvcnQiOiI0NDMiLCJpZCI6IjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJob3N0Ijoid3d3LmJpbmcuY29tIiwicGF0aCI6Ii9jY0xTL2ZzbGRzZV8xOTIubTN1OCIsInRscyI6InRscyIsInNuaSI6InVrMDFhLmFueWNvLnZpcCIsImZwIjoiZmlyZWZveCIsInJlbWFya3MiOiLwn4es8J+HpyBVbml0ZWQgS2luZ2RvbSAtIE5ldGhlcml0ZSAtIDg5NDMiLCJwcyI6IvCfh6zwn4enIFVuaXRlZCBLaW5nZG9tIC0gTmV0aGVyaXRlIC0gODk0MyJ9
