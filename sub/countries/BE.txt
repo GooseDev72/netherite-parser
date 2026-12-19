@@ -1,6 +1,3 @@
-# 🪨 Netherite Parser | 4 нод | фильтр по Belgium
+# 🪨 Netherite Parser | 1 нод | фильтр по Belgium
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.224:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%20-%20Netherite%20-%202041
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.58:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%20-%20Netherite%20-%204496
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.232:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%20-%20Netherite%20-%205739
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.152.192.194:19999#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%20-%20Netherite%20-%202865
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.152.192.226:19999#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%20-%20Netherite%20-%206078
