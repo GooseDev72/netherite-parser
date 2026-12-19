@@ -1,13 +1,14 @@
-# 🪨 Netherite Parser | 11 нод | фильтр по Germany
+# 🪨 Netherite Parser | 12 нод | фильтр по Germany
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&sni=hy.cksurge.ir&fp=chrome&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201570
-vless://cf2bc205-93c8-4243-bbdb-a6509e9ff9a1@81.94.148.114:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&fp=chrome&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&sid=4d3068f7578dd33d#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201690
-vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.wildberries.ru&fp=chrome&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203847
-vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%206153
-vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&sid=8a8fb1485bee7c6b#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208102
-vless://804a5943-d73a-4961-aebc-aa73c8d6515c@cli3072.de2-vk6.wcloud.su:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cli3072.de2-vk6.wcloud.su&fp=firefox&pbk=RXn2mvWcf_6_y5GxIzNR0_GEijmoSMrTpRnRc0wQEgM&sid=734d92a030bf91f9#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209322
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.37:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%207478
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.171:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208164
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.9:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209048
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203991
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205199
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@195.110.15.138:443?security=reality&encryption=none&sni=tgju.org&fp=firefox&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=42#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202451
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&sni=hy.cksurge.ir&fp=chrome&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202645
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@www.fervian.ir:443?security=reality&encryption=none&sni=tgju.org&fp=chrome&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=42#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%206505
+vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&sid=670ed9f350bd8ee0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%207171
+vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%207255
+vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=gm.omgcloud.ru&fp=chrome&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208000
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.209:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205566
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.36:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%207562
+hysteria2://t2lvBYjIC4MotWkAiOwURbQKd25rtE3O@hhhhh.apruxdomain.lol:443?sni=hhhhh.apruxdomain.lol&obfs=salamander&obfs-password=qtcRpbf5MPDoZwa2cjpDv5c3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201024
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201447
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202506
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@roast.cloudapp.info:443?sni=roast.cloudapp.info#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208906

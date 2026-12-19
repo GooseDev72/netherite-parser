@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Australia
+# 🪨 Netherite Parser | 2 нод | фильтр по Australia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20-%20Netherite%20-%208468
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20-%20Netherite%20-%202707
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20-%20Netherite%20-%203890

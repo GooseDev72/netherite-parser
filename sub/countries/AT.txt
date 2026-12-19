@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Austria
+# 🪨 Netherite Parser | 3 нод | фильтр по Austria
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@85.192.27.148:4443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&fp=safari&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&sid=3f645109a2aeec5c#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%203516
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@85.192.27.148:4443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&fp=chrome&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&sid=3f645109a2aeec5c#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%204939
+vless://8182a5f5-f32c-47de-ac38-010e8681d7cb@85.192.27.148:4443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=api-maps.yandex.ru&fp=firefox&pbk=uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE&sid=3f645109a2aeec5c#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%207484
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.97:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%208495

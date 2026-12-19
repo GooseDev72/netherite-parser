@@ -1,9 +1,9 @@
 # 🪨 Netherite Parser | 7 нод | фильтр по Finland
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&path=%2F&host=a7db48c8.adhara.sarl&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%203832
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=chrome&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%204258
-vless://6ce3e17c-4be9-4932-8941-78c72fc6061a@196.196.203.58:443?security=tls&encryption=none&sni=6ce3e17c.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%205696
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%208514
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=chrome&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%208574
-vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@109.66.98.89:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=f0d6a8t.fi11.hopnode.icu&fp=firefox&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209737
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@107.149.35.18:19999#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%206352
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&path=%2F&host=a7db48c8.adhara.sarl&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%201503
+vless://6ce3e17c-4be9-4932-8941-78c72fc6061a@196.196.203.58:443?security=tls&encryption=none&sni=6ce3e17c.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202791
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=chrome&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202857
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&encryption=none&sni=a7db48c8.adhara.sarl&fp=firefox&type=xhttp&mode=auto#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%203488
+vless://804a5943-d73a-4961-aebc-aa73c8d6515c@196.196.204.171:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=f0d6a8t.fi11.hopnode.icu&fp=chrome&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%203859
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@107.149.35.18:19999#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%202776
+ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20-%20Netherite%20-%209972
