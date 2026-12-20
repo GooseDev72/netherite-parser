@@ -1,13 +1,11 @@
-# 🪨 Netherite Parser | 11 нод | фильтр по HY2
+# 🪨 Netherite Parser | 9 нод | фильтр по HY2
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20-%20Netherite%20-%201188
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@187.7.206.116:8444?sni=app.cdninkerov.ru#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202359
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208294
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209616
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202144
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202580
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202692
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%207665
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208264
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%209371
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%202594
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20Australia%20-%20Netherite%20-%208878
+hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20-%20Netherite%20-%202722
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201873
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%205653
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%206485
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208216
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208383
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%207593
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%205359
