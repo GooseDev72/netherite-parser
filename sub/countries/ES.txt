@@ -1,3 +1,5 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Spain
+# 🪨 Netherite Parser | 3 нод | фильтр по Spain
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.81:19999#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%205645
+vless://00b0cbf8-15c6-4d38-9455-2b6f551c7930@171.22.133.122:25203?security=reality&encryption=none&sni=sevravpn.ru&fp=firefox&pbk=iCuATCxMm2AlQS_fdeqKaMa8eeiJspfzZIelnY5o2Sg&sid=837a6c002cc7bae3&type=xhttp&path=%2Fsession&mode=auto#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%202434
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%203387
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.90:19999#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20-%20Netherite%20-%209172
