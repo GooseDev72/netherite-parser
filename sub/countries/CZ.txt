@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Czechia
+# 🪨 Netherite Parser | 2 нод | фильтр по Czechia
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://4d945644-69ab-47e0-98b3-d43a6313135d@91.199.147.41:443?security=tls&encryption=none&sni=mhox6xz96zge3qv5hisufj9b.pages.dev&fp=chrome&type=ws&path=%2Fvl%2FSaXqikbSPA3ImtmZKAFin%3Fed%3D2560fp%3Dchromefp%3Dchrome&host=mhox6xz96zge3qv5hisufj9b.pages.dev#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20-%20Netherite%20-%208987
+vless://5c6adb19-62ea-4ff5-bf94-d10c6c03802e@153.76.190.48:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=wiki.wetkiss.ru&fp=firefox&pbk=47hpphduzqRFoqZoPU0WBbpuBnIcSxmuiLkpfU9jmTA&sid=7ab6a48d34079ca2#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20-%20Netherite%20-%201592
+vless://8f70ee61-01b1-4c00-a6f0-fcaaba1e5840@45.151.183.219:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=gtcdn.api.wdplonta.work&fp=firefox&pbk=1he5EyHxI595x0mNkFNxOebUOQZGVGIy_c92bn1qO2o&sid=ac31827454d7f693#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20-%20Netherite%20-%202258
