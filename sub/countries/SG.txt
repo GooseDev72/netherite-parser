@@ -1,7 +1,3 @@
-# 🪨 Netherite Parser | 5 нод | фильтр по Singapore
+# 🪨 Netherite Parser | 1 нод | фильтр по Singapore
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.52:52014?security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%206583
-vmess://eyJ2IjoiMiIsImFkZCI6IjE3OC44My4xMTQuNTMiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6Im5vbmUiLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDUwNTMiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDUwNTMifQ==
-vmess://eyJ2IjoiMiIsImFkZCI6IjE3OC44My4xMTQuODAiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6Im5vbmUiLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDUyODciLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDUyODcifQ==
-vmess://eyJ2IjoiMiIsImFkZCI6IjE3OC44My4xMTQuOTgiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwicmVtYXJrcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDg0MTYiLCJwcyI6IvCfh7jwn4esIFNpbmdhcG9yZSAtIE5ldGhlcml0ZSAtIDg0MTYifQ==
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%204734
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%201427
