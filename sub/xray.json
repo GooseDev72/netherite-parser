@@ -235,31 +235,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "91.211.27.231",
           "port": 42848,
           "version": 2
@@ -280,7 +255,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-6"
+        "tag": "proxy-5"
       },
       {
         "protocol": "hysteria",
@@ -305,32 +280,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-7"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "130.78.30.86",
-          "port": 8445,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "app.cdninkerov.ru"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "fuONZkOyTqFgecj0pfrlpP12"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-8"
+        "tag": "proxy-6"
       },
       {
         "protocol": "hysteria",
@@ -355,7 +305,32 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-9"
+        "tag": "proxy-7"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-8"
       },
       {
         "protocol": "hysteria",
@@ -380,7 +355,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-10"
+        "tag": "proxy-9"
       },
       {
         "tag": "direct",
@@ -1480,31 +1455,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "91.211.27.231",
           "port": 42848,
           "version": 2
@@ -1525,7 +1475,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-1"
       },
       {
         "protocol": "hysteria",
@@ -1550,32 +1500,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "130.78.30.86",
-          "port": 8445,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "app.cdninkerov.ru"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "fuONZkOyTqFgecj0pfrlpP12"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-4"
+        "tag": "proxy-2"
       },
       {
         "protocol": "hysteria",
@@ -1600,7 +1525,32 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-5"
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-4"
       },
       {
         "tag": "direct",
