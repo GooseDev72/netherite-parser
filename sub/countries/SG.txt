@@ -1,3 +1,3 @@
 # 🪨 Netherite Parser | 1 нод | фильтр по Singapore
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%209535
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Netherite%20-%202702

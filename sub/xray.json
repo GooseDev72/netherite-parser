@@ -200,19 +200,29 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "50.7.38.243",
-          "port": 443,
+          "address": "84.38.185.57",
+          "port": 36109,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "promo.betust.net"
+            "serverName": "nl3.lumacache.com"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+            "auth": "1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY"
+          },
+          "finalmask": {
+            "udp": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f"
+                }
+              }
+            ]
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -221,156 +231,6 @@
           }
         },
         "tag": "proxy-4"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "146.103.102.187",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "docs.blog-forme.ru"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "promo.betust.net",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-7"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "promo.betust.net",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "promo.betust.net"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-8"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-9"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-10"
       },
       {
         "protocol": "hysteria",
@@ -395,7 +255,182 @@
             "tcpNoDelay": true
           }
         },
+        "tag": "proxy-5"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "50.7.38.243",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-6"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-7"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "promo.betust.net",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-9"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "promo.betust.net",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-10"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
         "tag": "proxy-11"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "146.103.102.187",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "docs.blog-forme.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-12"
       },
       {
         "protocol": "hysteria",
@@ -430,7 +465,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-12"
+        "tag": "proxy-13"
       },
       {
         "protocol": "hysteria",
@@ -455,7 +490,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-13"
+        "tag": "proxy-14"
       },
       {
         "tag": "direct",
@@ -1325,19 +1360,29 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "50.7.38.243",
-          "port": 443,
+          "address": "84.38.185.57",
+          "port": 36109,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "promo.betust.net"
+            "serverName": "nl3.lumacache.com"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+            "auth": "1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:lZjQyqw25Ig4OsD1SaoOdeXfquAw56wka3ru_vqFayY"
+          },
+          "finalmask": {
+            "udp": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f"
+                }
+              }
+            ]
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -1346,156 +1391,6 @@
           }
         },
         "tag": "proxy-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "171.22.183.158",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "146.103.102.187",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "docs.blog-forme.ru"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "promo.betust.net",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-4"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "promo.betust.net",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "promo.betust.net"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-7"
       },
       {
         "protocol": "hysteria",
@@ -1520,7 +1415,182 @@
             "tcpNoDelay": true
           }
         },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "50.7.38.243",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "171.22.183.158",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-5"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "promo.betust.net",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "promo.betust.net"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-6"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "promo.betust.net",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-7"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
         "tag": "proxy-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "146.103.102.187",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "docs.blog-forme.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-9"
       },
       {
         "tag": "direct",
