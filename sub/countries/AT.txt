@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Austria
+# 🪨 Netherite Parser | 2 нод | фильтр по Austria
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%206184
+hysteria2://cdd21509-9f2a-4835-a40f-448d2b4f1db7@45.89.105.8:443?sni=at-256-iiiy.tunel-to-russia.site&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%202209
+hysteria2://ebecafb5-0bac-4333-9bc4-6c3eb728e311@45.150.38.245:443?sni=45.150.38.245#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20-%20Netherite%20-%207707

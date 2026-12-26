@@ -115,6 +115,59 @@
       {
         "protocol": "hysteria",
         "settings": {
+          "address": "45.89.105.8",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "at-256-iiiy.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "cdd21509-9f2a-4835-a40f-448d2b4f1db7"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.150.38.245",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "45.150.38.245"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "ebecafb5-0bac-4333-9bc4-6c3eb728e311"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
           "address": "159.13.55.48",
           "port": 20000,
           "version": 2
@@ -145,7 +198,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-1"
+        "tag": "proxy-3"
       },
       {
         "protocol": "hysteria",
@@ -170,24 +223,24 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-4"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
+          "address": "althys2.superbuba.top",
+          "port": 44445,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "171.22.183.158"
+            "serverName": "althys2.superbuba.top"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+            "auth": "7914b0c4-dbef-437c-8034-13f45ea204ea"
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -195,7 +248,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy-5"
       },
       {
         "protocol": "hysteria",
@@ -220,7 +273,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-6"
       },
       {
         "protocol": "hysteria",
@@ -245,7 +298,67 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-5"
+        "tag": "proxy-7"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "147.45.149.88",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "nl.nobelchat.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "NL2026hy"
+          },
+          "finalmask": {
+            "udp": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "SalamanderNL2026"
+                }
+              }
+            ]
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-9"
       },
       {
         "protocol": "hysteria",
@@ -270,7 +383,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-6"
+        "tag": "proxy-10"
       },
       {
         "protocol": "hysteria",
@@ -295,7 +408,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-7"
+        "tag": "proxy-11"
       },
       {
         "protocol": "hysteria",
@@ -320,7 +433,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-8"
+        "tag": "proxy-12"
       },
       {
         "protocol": "hysteria",
@@ -345,7 +458,255 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-9"
+        "tag": "proxy-13"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIP"
+        }
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole",
+        "settings": {
+          "response": {
+            "type": "http"
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-in"
+          ],
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "balancerTag": "balancer"
+        }
+      ],
+      "balancers": [
+        {
+          "tag": "balancer",
+          "selector": [
+            "proxy"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          }
+        }
+      ]
+    },
+    "burstObservatory": {
+      "subjectSelector": [
+        "proxy"
+      ],
+      "pingConfig": {
+        "connectivity": "https://www.gstatic.com/generate_204",
+        "destination": "https://www.google.com/generate_204",
+        "interval": "60s",
+        "timeout": "3s",
+        "sampling": 2
+      }
+    },
+    "stats": {},
+    "policy": {
+      "levels": {
+        "8": {
+          "connIdle": 300,
+          "downlinkOnly": 1,
+          "handshake": 4,
+          "uplinkOnly": 1
+        }
+      },
+      "system": {
+        "showJSONError": true
+      }
+    }
+  },
+  {
+    "remarks": "🇦🇹 Austria",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "hosts": {
+        "dns.google": [
+          "8.8.8.8",
+          "8.8.4.4",
+          "2001:4860:4860::8888",
+          "2001:4860:4860::8844"
+        ],
+        "dns.alidns.com": [
+          "223.5.5.5",
+          "223.6.6.6",
+          "2400:3200::1",
+          "2400:3200:baba::1"
+        ],
+        "one.one.one.one": [
+          "1.1.1.1",
+          "1.0.0.1",
+          "2606:4700:4700::1111",
+          "2606:4700:4700::1001"
+        ],
+        "dns.cloudflare.com": [
+          "1.1.1.1",
+          "1.0.0.1",
+          "2606:4700:4700::1111",
+          "2606:4700:4700::1001"
+        ]
+      },
+      "servers": [
+        "https://dns.google/dns-query",
+        {
+          "address": "https://dns.google/dns-query",
+          "domains": [
+            "domain:googleapis.cn",
+            "domain:gstatic.com"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://dns.alidns.com/dns-query",
+          "domains": [
+            "geosite:cn"
+          ],
+          "skipFallback": true,
+          "expectIPs": [
+            "geoip:cn"
+          ]
+        },
+        {
+          "address": "https://dns.alidns.com/dns-query",
+          "skipFallback": true,
+          "expectIPs": [
+            "geoip:cn"
+          ]
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls"
+          ],
+          "routeOnly": false
+        },
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "allowTransparent": false
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls"
+          ],
+          "routeOnly": false
+        },
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "allowTransparent": false
+        }
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10853,
+        "protocol": "dokodemo-door",
+        "settings": {
+          "address": "1.1.1.1",
+          "network": "tcp,udp",
+          "port": 53
+        },
+        "tag": "dns-in"
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.89.105.8",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "at-256-iiiy.tunel-to-russia.site",
+            "alpn": [
+              "h3"
+            ]
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "cdd21509-9f2a-4835-a40f-448d2b4f1db7"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "45.150.38.245",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "45.150.38.245"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "ebecafb5-0bac-4333-9bc4-6c3eb728e311"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-2"
       },
       {
         "tag": "direct",
@@ -880,6 +1241,226 @@
     }
   },
   {
+    "remarks": "🇩🇪 Germany",
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "hosts": {
+        "dns.google": [
+          "8.8.8.8",
+          "8.8.4.4",
+          "2001:4860:4860::8888",
+          "2001:4860:4860::8844"
+        ],
+        "dns.alidns.com": [
+          "223.5.5.5",
+          "223.6.6.6",
+          "2400:3200::1",
+          "2400:3200:baba::1"
+        ],
+        "one.one.one.one": [
+          "1.1.1.1",
+          "1.0.0.1",
+          "2606:4700:4700::1111",
+          "2606:4700:4700::1001"
+        ],
+        "dns.cloudflare.com": [
+          "1.1.1.1",
+          "1.0.0.1",
+          "2606:4700:4700::1111",
+          "2606:4700:4700::1001"
+        ]
+      },
+      "servers": [
+        "https://dns.google/dns-query",
+        {
+          "address": "https://dns.google/dns-query",
+          "domains": [
+            "domain:googleapis.cn",
+            "domain:gstatic.com"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://dns.alidns.com/dns-query",
+          "domains": [
+            "geosite:cn"
+          ],
+          "skipFallback": true,
+          "expectIPs": [
+            "geoip:cn"
+          ]
+        },
+        {
+          "address": "https://dns.alidns.com/dns-query",
+          "skipFallback": true,
+          "expectIPs": [
+            "geoip:cn"
+          ]
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls"
+          ],
+          "routeOnly": false
+        },
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "allowTransparent": false
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls"
+          ],
+          "routeOnly": false
+        },
+        "settings": {
+          "auth": "noauth",
+          "udp": true,
+          "allowTransparent": false
+        }
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10853,
+        "protocol": "dokodemo-door",
+        "settings": {
+          "address": "1.1.1.1",
+          "network": "tcp,udp",
+          "port": 53
+        },
+        "tag": "dns-in"
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "althys2.superbuba.top",
+          "port": 44445,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "althys2.superbuba.top"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "7914b0c4-dbef-437c-8034-13f45ea204ea"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-1"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIP"
+        }
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole",
+        "settings": {
+          "response": {
+            "type": "http"
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-in"
+          ],
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "balancerTag": "balancer"
+        }
+      ],
+      "balancers": [
+        {
+          "tag": "balancer",
+          "selector": [
+            "proxy"
+          ],
+          "strategy": {
+            "type": "leastPing"
+          }
+        }
+      ]
+    },
+    "burstObservatory": {
+      "subjectSelector": [
+        "proxy"
+      ],
+      "pingConfig": {
+        "connectivity": "https://www.gstatic.com/generate_204",
+        "destination": "https://www.google.com/generate_204",
+        "interval": "60s",
+        "timeout": "3s",
+        "sampling": 2
+      }
+    },
+    "stats": {},
+    "policy": {
+      "levels": {
+        "8": {
+          "connIdle": 300,
+          "downlinkOnly": 1,
+          "handshake": 4,
+          "uplinkOnly": 1
+        }
+      },
+      "system": {
+        "showJSONError": true
+      }
+    }
+  },
+  {
     "remarks": "🇳🇱 Netherlands",
     "log": {
       "loglevel": "warning"
@@ -995,31 +1576,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "50.7.38.243",
           "port": 443,
           "version": 2
@@ -1040,7 +1596,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-2"
+        "tag": "proxy-1"
       },
       {
         "protocol": "hysteria",
@@ -1065,7 +1621,67 @@
             "tcpNoDelay": true
           }
         },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "147.45.149.88",
+          "port": 8443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "nl.nobelchat.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "NL2026hy"
+          },
+          "finalmask": {
+            "udp": [
+              {
+                "type": "salamander",
+                "settings": {
+                  "password": "SalamanderNL2026"
+                }
+              }
+            ]
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
         "tag": "proxy-3"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "171.22.183.158"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-4"
       },
       {
         "protocol": "hysteria",
@@ -1090,7 +1706,7 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-5"
       },
       {
         "tag": "direct",

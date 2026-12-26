@@ -2,55 +2,96 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: 🇧🇷 Brazil - Netherite - 2766
+- name: 🇦🇹 Austria - Netherite - 3988
+  type: hysteria2
+  server: 45.150.38.245
+  port: 443
+  password: ebecafb5-0bac-4333-9bc4-6c3eb728e311
+  servername: 45.150.38.245
+  tls: true
+- name: 🇦🇹 Austria - Netherite - 7967
+  type: hysteria2
+  server: 45.89.105.8
+  port: 443
+  password: cdd21509-9f2a-4835-a40f-448d2b4f1db7
+  servername: at-256-iiiy.tunel-to-russia.site
+  alpn:
+  - h3
+  tls: true
+- name: 🇦🇺 Australia - Netherite - 1839
+  type: hysteria2
+  server: 159.13.55.48
+  port: 20000
+  password: b42d90fa667942aebc734d60
+  servername: hy2-au2.whuiy.xyz
+  tls: true
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+- name: 🇧🇷 Brazil - Netherite - 9010
   type: hysteria2
   server: 134.65.224.86
   port: 33000
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   servername: hy1.kipfel.dev
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 3914
+- name: 🇩🇪 Germany - Netherite - 3886
+  type: hysteria2
+  server: althys2.superbuba.top
+  port: 44445
+  password: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  servername: althys2.superbuba.top
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 1678
   type: hysteria2
   server: 91.211.27.231
   port: 42848
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  servername: 171.22.183.158
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7583
+- name: 🇳🇱 Netherlands - Netherite - 3087
   type: hysteria2
   server: 171.22.183.158
   port: 42848
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   servername: 171.22.183.158
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 8323
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  servername: 171.22.183.158
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 9498
+- name: 🇳🇱 Netherlands - Netherite - 6741
   type: hysteria2
   server: 50.7.38.243
   port: 443
   password: d4ca9415f0eac7897472e1e5b86d2e96
   servername: promo.betust.net
   tls: true
-- name: 🇸🇬 Singapore - Netherite - 8715
+- name: 🇳🇱 Netherlands - Netherite - 8121
+  type: hysteria2
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 9821
+  type: hysteria2
+  server: 147.45.149.88
+  port: 8443
+  password: NL2026hy
+  servername: nl.nobelchat.ru
+  tls: true
+  obfs: salamander
+  obfs-password: SalamanderNL2026
+- name: 🇸🇬 Singapore - Netherite - 2128
   type: hysteria2
   server: 66.90.116.144
   port: 443
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   servername: app.streamru30.net
   tls: true
-- name: 🇹🇭 Thailand - Netherite - 2741
+- name: 🇹🇭 Thailand - Netherite - 7895
   type: hysteria2
   server: 117.18.125.227
   port: 33000
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   servername: hy0.kipfel.dev
   tls: true
-- name: 🇺🇸 United States - Netherite - 3949
+- name: 🇺🇸 United States - Netherite - 1417
   type: hysteria2
   server: hy2-us.tofreedom.ru
   port: 1935
@@ -61,13 +102,18 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 🇧🇷 Brazil - Netherite - 2766
-  - 🇳🇱 Netherlands - Netherite - 3914
-  - 🇳🇱 Netherlands - Netherite - 7583
-  - 🇳🇱 Netherlands - Netherite - 8323
-  - 🇳🇱 Netherlands - Netherite - 9498
-  - 🇸🇬 Singapore - Netherite - 8715
-  - 🇹🇭 Thailand - Netherite - 2741
-  - 🇺🇸 United States - Netherite - 3949
+  - 🇦🇹 Austria - Netherite - 3988
+  - 🇦🇹 Austria - Netherite - 7967
+  - 🇦🇺 Australia - Netherite - 1839
+  - 🇧🇷 Brazil - Netherite - 9010
+  - 🇩🇪 Germany - Netherite - 3886
+  - 🇳🇱 Netherlands - Netherite - 1678
+  - 🇳🇱 Netherlands - Netherite - 3087
+  - 🇳🇱 Netherlands - Netherite - 6741
+  - 🇳🇱 Netherlands - Netherite - 8121
+  - 🇳🇱 Netherlands - Netherite - 9821
+  - 🇸🇬 Singapore - Netherite - 2128
+  - 🇹🇭 Thailand - Netherite - 7895
+  - 🇺🇸 United States - Netherite - 1417
 rules:
 - MATCH,PROXY

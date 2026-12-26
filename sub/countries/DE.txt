@@ -1,8 +1,3 @@
-# 🪨 Netherite Parser | 6 нод | фильтр по Germany
+# 🪨 Netherite Parser | 1 нод | фильтр по Germany
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&sid=c0129ed0f372d951#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202290
-vless://235235d8-698d-4d1e-8174-f81d8ec0991d@157.22.192.233:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.wildberries.ru&fp=firefox&pbk=H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI&sid=843f1527bf032568#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%202511
-vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&fp=firefox&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sid=abcdef#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208853
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.54:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%203495
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.72:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%206622
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.36:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%208022
+hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205830
