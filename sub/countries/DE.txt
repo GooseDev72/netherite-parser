@@ -1,3 +1,3 @@
 # 🪨 Netherite Parser | 1 нод | фильтр по Germany
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%205830
+hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201923
