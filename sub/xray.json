@@ -115,7 +115,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "134.65.224.86",
+          "address": "hy1.kipfel.dev",
           "port": 33000,
           "version": 2
         },
@@ -123,7 +123,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "hy1.kipfel.dev"
+            "serverName": ""
           },
           "hysteriaSettings": {
             "version": 2,
@@ -140,7 +140,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "hy1.kipfel.dev",
+          "address": "134.65.224.86",
           "port": 33000,
           "version": 2
         },
@@ -148,7 +148,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": ""
+            "serverName": "hy1.kipfel.dev"
           },
           "hysteriaSettings": {
             "version": 2,
@@ -225,81 +225,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "91.211.27.231"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-5"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-7"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "171.22.183.158",
           "port": 42848,
           "version": 2
@@ -320,7 +245,32 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-8"
+        "tag": "proxy-5"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "212.34.137.105",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "shorts.blog-forme.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-6"
       },
       {
         "protocol": "hysteria",
@@ -355,24 +305,74 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-9"
+        "tag": "proxy-7"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "50.7.38.243",
-          "port": 443,
+          "address": "91.211.27.231",
+          "port": 42848,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "promo.betust.net"
+            "serverName": "171.22.183.158"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-8"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-9"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "91.211.27.231"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -385,19 +385,19 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "212.34.137.105",
-          "port": 443,
+          "address": "209.50.228.248",
+          "port": 2443,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "shorts.blog-forme.ru"
+            "serverName": "ma2.freeguard.org"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
+            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -431,31 +431,6 @@
           }
         },
         "tag": "proxy-12"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "209.50.228.248",
-          "port": 2443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "ma2.freeguard.org"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-13"
       },
       {
         "tag": "direct",
@@ -655,7 +630,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "134.65.224.86",
+          "address": "hy1.kipfel.dev",
           "port": 33000,
           "version": 2
         },
@@ -663,7 +638,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "hy1.kipfel.dev"
+            "serverName": ""
           },
           "hysteriaSettings": {
             "version": 2,
@@ -680,7 +655,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "hy1.kipfel.dev",
+          "address": "134.65.224.86",
           "port": 33000,
           "version": 2
         },
@@ -688,7 +663,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": ""
+            "serverName": "hy1.kipfel.dev"
           },
           "hysteriaSettings": {
             "version": 2,
@@ -1350,81 +1325,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "91.211.27.231"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-1"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "171.22.183.158"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "91.211.27.231",
-          "port": 42848,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": ""
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "171.22.183.158",
           "port": 42848,
           "version": 2
@@ -1445,7 +1345,32 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-1"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "212.34.137.105",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "shorts.blog-forme.ru"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-2"
       },
       {
         "protocol": "hysteria",
@@ -1480,24 +1405,74 @@
             "tcpNoDelay": true
           }
         },
-        "tag": "proxy-5"
+        "tag": "proxy-3"
       },
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "50.7.38.243",
-          "port": 443,
+          "address": "91.211.27.231",
+          "port": 42848,
           "version": 2
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "promo.betust.net"
+            "serverName": "171.22.183.158"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "d4ca9415f0eac7897472e1e5b86d2e96"
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-4"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": ""
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+          },
+          "sockopt": {
+            "domainStrategy": "UseIP",
+            "tcpKeepAliveIdle": 100,
+            "tcpNoDelay": true
+          }
+        },
+        "tag": "proxy-5"
+      },
+      {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "91.211.27.231",
+          "port": 42848,
+          "version": 2
+        },
+        "streamSettings": {
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "91.211.27.231"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
           },
           "sockopt": {
             "domainStrategy": "UseIP",
@@ -1506,31 +1481,6 @@
           }
         },
         "tag": "proxy-6"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "212.34.137.105",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "shorts.blog-forme.ru"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
-          },
-          "sockopt": {
-            "domainStrategy": "UseIP",
-            "tcpKeepAliveIdle": 100,
-            "tcpNoDelay": true
-          }
-        },
-        "tag": "proxy-7"
       },
       {
         "tag": "direct",
@@ -1730,7 +1680,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "51.81.87.73",
+          "address": "209.50.228.248",
           "port": 2443,
           "version": 2
         },
@@ -1738,7 +1688,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "rs6.freeguard.org"
+            "serverName": "ma2.freeguard.org"
           },
           "hysteriaSettings": {
             "version": 2,
@@ -1755,7 +1705,7 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "209.50.228.248",
+          "address": "51.81.87.73",
           "port": 2443,
           "version": 2
         },
@@ -1763,7 +1713,7 @@
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "ma2.freeguard.org"
+            "serverName": "rs6.freeguard.org"
           },
           "hysteriaSettings": {
             "version": 2,
