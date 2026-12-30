@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по United States
+# 🪨 Netherite Parser | 2 нод | фильтр по United States
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%206006
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@15.204.243.106:2443?sni=rs5.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%203773
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@51.81.87.73:2443?sni=rs6.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%209554

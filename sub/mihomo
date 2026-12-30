@@ -2,16 +2,16 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: 🇨🇭 Switzerland - Netherite - 2747
+- name: 🇩🇪 Germany - Netherite - 5263
   type: hysteria2
-  server: 82.117.87.133
-  port: 20010
-  password: 7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe
-  servername: g.play2go.gay
+  server: 31.76.27.151
+  port: 48295
+  password: 5wnfo81jw35128k0
+  servername: 31.76.27.151
   tls: true
   obfs: salamander
-  obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
-- name: 🇫🇷 France - Netherite - 6012
+  obfs-password: 141bykif4148rtll
+- name: 🇫🇷 France - Netherite - 6910
   type: hysteria2
   server: 82.117.87.133
   port: 20011
@@ -20,49 +20,14 @@ proxies:
   tls: true
   obfs: salamander
   obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
-- name: 🇳🇬 Nigeria - Netherite - 5412
+- name: 🇬🇧 United Kingdom - Netherite - 6649
   type: hysteria2
-  server: 103.97.91.17
+  server: 23.81.37.216
   port: 2443
   password: b652305a-0c63-4527-8cb3-0ea582076124
-  servername: la.freeguard.org
+  servername: wa.freeguard.org
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 3890
-  type: hysteria2
-  server: 212.34.137.105
-  port: 443
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  servername: shorts.blog-forme.ru
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 5695
-  type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  servername: 171.22.183.158
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 6269
-  type: hysteria2
-  server: 130.78.30.86
-  port: 8445
-  password: fuONZkOyTqFgecj0pfrlpP12
-  servername: app.cdninkerov.ru
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 6883
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  servername: promo.betust.net
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7501
-  type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  servername: promo.betust.net
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 9251
+- name: 🇳🇱 Netherlands - Netherite - 2757
   type: hysteria2
   server: 147.45.149.88
   port: 8443
@@ -71,35 +36,76 @@ proxies:
   tls: true
   obfs: salamander
   obfs-password: SalamanderNL2026
-- name: 🇸🇪 Sweden - Netherite - 6805
+- name: 🇳🇱 Netherlands - Netherite - 2763
   type: hysteria2
-  server: 48.102.166.185
+  server: promo.betust.net
   port: 443
-  password: aa1277571258a76e3274aa6bb30e38aa
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  servername: promo.betust.net
   tls: true
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-- name: 🇺🇸 United States - Netherite - 7144
+- name: 🇳🇱 Netherlands - Netherite - 3027
+  type: hysteria2
+  server: 50.7.38.243
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  servername: promo.betust.net
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 3826
+  type: hysteria2
+  server: 130.78.30.86
+  port: 8445
+  password: fuONZkOyTqFgecj0pfrlpP12
+  servername: app.cdninkerov.ru
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 4365
+  type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  servername: 171.22.183.158
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 9572
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  tls: true
+- name: 🇺🇸 United States - Netherite - 4099
+  type: hysteria2
+  server: 209.50.228.248
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  servername: ma2.freeguard.org
+  tls: true
+- name: 🇺🇸 United States - Netherite - 4339
   type: hysteria2
   server: 51.81.87.73
   port: 2443
   password: b652305a-0c63-4527-8cb3-0ea582076124
   servername: rs6.freeguard.org
   tls: true
+- name: 🇺🇸 United States - Netherite - 7271
+  type: hysteria2
+  server: 15.204.243.106
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  servername: rs5.freeguard.org
+  tls: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 🇨🇭 Switzerland - Netherite - 2747
-  - 🇫🇷 France - Netherite - 6012
-  - 🇳🇬 Nigeria - Netherite - 5412
-  - 🇳🇱 Netherlands - Netherite - 3890
-  - 🇳🇱 Netherlands - Netherite - 5695
-  - 🇳🇱 Netherlands - Netherite - 6269
-  - 🇳🇱 Netherlands - Netherite - 6883
-  - 🇳🇱 Netherlands - Netherite - 7501
-  - 🇳🇱 Netherlands - Netherite - 9251
-  - 🇸🇪 Sweden - Netherite - 6805
-  - 🇺🇸 United States - Netherite - 7144
+  - 🇩🇪 Germany - Netherite - 5263
+  - 🇫🇷 France - Netherite - 6910
+  - 🇬🇧 United Kingdom - Netherite - 6649
+  - 🇳🇱 Netherlands - Netherite - 2757
+  - 🇳🇱 Netherlands - Netherite - 2763
+  - 🇳🇱 Netherlands - Netherite - 3027
+  - 🇳🇱 Netherlands - Netherite - 3826
+  - 🇳🇱 Netherlands - Netherite - 4365
+  - 🇳🇱 Netherlands - Netherite - 9572
+  - 🇺🇸 United States - Netherite - 4099
+  - 🇺🇸 United States - Netherite - 4339
+  - 🇺🇸 United States - Netherite - 7271
 rules:
 - MATCH,PROXY
