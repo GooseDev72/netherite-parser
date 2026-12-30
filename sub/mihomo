@@ -2,55 +2,76 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: 🇳🇬 Nigeria - Netherite - 2924
+- name: 🇨🇭 Switzerland - Netherite - 2747
+  type: hysteria2
+  server: 82.117.87.133
+  port: 20010
+  password: 7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe
+  servername: g.play2go.gay
+  tls: true
+  obfs: salamander
+  obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
+- name: 🇫🇷 France - Netherite - 6012
+  type: hysteria2
+  server: 82.117.87.133
+  port: 20011
+  password: 7bd7c4aa-52c4-482c-bdcc-e7380fa6b5fe
+  servername: metrics.prismix.cc
+  tls: true
+  obfs: salamander
+  obfs-password: -bgbhGhG9yC-MCAQ6pJCHuycKqC7y9V5gXw_mKv8qpE
+- name: 🇳🇬 Nigeria - Netherite - 5412
   type: hysteria2
   server: 103.97.91.17
   port: 2443
   password: b652305a-0c63-4527-8cb3-0ea582076124
   servername: la.freeguard.org
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 2313
-  type: hysteria2
-  server: 130.78.30.86
-  port: 8445
-  password: fuONZkOyTqFgecj0pfrlpP12
-  servername: app.cdninkerov.ru
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 2381
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 3107
-  type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  servername: promo.betust.net
-  tls: true
-- name: 🇳🇱 Netherlands - Netherite - 5037
+- name: 🇳🇱 Netherlands - Netherite - 3890
   type: hysteria2
   server: 212.34.137.105
   port: 443
   password: 9acefc01-f649-42f8-a09e-9d62414f140b
   servername: shorts.blog-forme.ru
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7639
+- name: 🇳🇱 Netherlands - Netherite - 5695
   type: hysteria2
   server: 171.22.183.158
   port: 42848
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   servername: 171.22.183.158
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7777
+- name: 🇳🇱 Netherlands - Netherite - 6269
+  type: hysteria2
+  server: 130.78.30.86
+  port: 8445
+  password: fuONZkOyTqFgecj0pfrlpP12
+  servername: app.cdninkerov.ru
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 6883
+  type: hysteria2
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  servername: promo.betust.net
+  tls: true
+- name: 🇳🇱 Netherlands - Netherite - 7501
   type: hysteria2
   server: 50.7.38.243
   port: 443
   password: d4ca9415f0eac7897472e1e5b86d2e96
   servername: promo.betust.net
   tls: true
-- name: 🇸🇪 Sweden - Netherite - 9315
+- name: 🇳🇱 Netherlands - Netherite - 9251
+  type: hysteria2
+  server: 147.45.149.88
+  port: 8443
+  password: NL2026hy
+  servername: nl.nobelchat.ru
+  tls: true
+  obfs: salamander
+  obfs-password: SalamanderNL2026
+- name: 🇸🇪 Sweden - Netherite - 6805
   type: hysteria2
   server: 48.102.166.185
   port: 443
@@ -58,7 +79,7 @@ proxies:
   tls: true
   obfs: salamander
   obfs-password: da46afcd70aee39439c6bfdafa387235
-- name: 🇺🇸 United States - Netherite - 5727
+- name: 🇺🇸 United States - Netherite - 7144
   type: hysteria2
   server: 51.81.87.73
   port: 2443
@@ -69,14 +90,16 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 🇳🇬 Nigeria - Netherite - 2924
-  - 🇳🇱 Netherlands - Netherite - 2313
-  - 🇳🇱 Netherlands - Netherite - 2381
-  - 🇳🇱 Netherlands - Netherite - 3107
-  - 🇳🇱 Netherlands - Netherite - 5037
-  - 🇳🇱 Netherlands - Netherite - 7639
-  - 🇳🇱 Netherlands - Netherite - 7777
-  - 🇸🇪 Sweden - Netherite - 9315
-  - 🇺🇸 United States - Netherite - 5727
+  - 🇨🇭 Switzerland - Netherite - 2747
+  - 🇫🇷 France - Netherite - 6012
+  - 🇳🇬 Nigeria - Netherite - 5412
+  - 🇳🇱 Netherlands - Netherite - 3890
+  - 🇳🇱 Netherlands - Netherite - 5695
+  - 🇳🇱 Netherlands - Netherite - 6269
+  - 🇳🇱 Netherlands - Netherite - 6883
+  - 🇳🇱 Netherlands - Netherite - 7501
+  - 🇳🇱 Netherlands - Netherite - 9251
+  - 🇸🇪 Sweden - Netherite - 6805
+  - 🇺🇸 United States - Netherite - 7144
 rules:
 - MATCH,PROXY
