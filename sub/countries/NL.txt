@@ -1,8 +1,8 @@
 # 🪨 Netherite Parser | 6 нод | фильтр по Netherlands
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202645
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204809
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%205920
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%207046
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%207821
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209178
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202271
+hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202925
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204019
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%205516
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208471
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%209328
