@@ -1,10 +1,12 @@
-# 🪨 Netherite Parser | 8 нод | фильтр по tcp
+# 🪨 Netherite Parser | 10 нод | фильтр по tcp
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%201182
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@195.128.101.253:2443?sni=ka2.freeguard.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Netherite%20-%209096
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%20-%20Netherite%20-%203640
-hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%202328
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204163
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%204398
-hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%205538
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?sni=dal3.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%204382
+hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com:443?sni=3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20SAR%20China%20-%20Netherite%20-%209443
+hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20-%20Netherite%20-%206122
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201074
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201283
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%201696
+hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&obfs=salamander&obfs-password=SalamanderNL2026#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20-%20Netherite%20-%208204
+hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@62.182.192.247:443?sni=se.sk33t.lol#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%201768
+hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20-%20Netherite%20-%207273
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?sni=dal3.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208163
+hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?sni=ma2.freeguard.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Netherite%20-%208823
