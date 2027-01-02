@@ -2,44 +2,42 @@ mixed-port: 7890
 allow-lan: false
 mode: rule
 proxies:
-- name: 🇭🇰 Hong Kong SAR China - Netherite - 9642
+- name: 🇬🇧 United Kingdom - Netherite - 9471
   type: hysteria2
-  server: 3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com
-  port: 443
-  password: 367e233c-2f54-11ee-9ae1-f23c9164ca5d
-  servername: 3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com
+  server: 23.81.37.216
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  servername: wa.freeguard.org
   tls: true
-- name: 🇰🇷 South Korea - Netherite - 4884
+- name: 🇮🇩 Indonesia - Netherite - 6957
   type: hysteria2
-  server: 193.122.106.29
-  port: 20000
-  password: C0DD7bgChaltqnh/T2az6ijM
-  servername: hy2-kr.whuiy.xyz
+  server: 172.235.244.154
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  servername: ja.freeguard.org
   tls: true
-  obfs: salamander
-  obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇳🇱 Netherlands - Netherite - 2574
+- name: 🇯🇵 Japan - Netherite - 4711
   type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  servername: promo.betust.net
+  server: 131.143.214.124
+  port: 40000
+  password: po0JtdUbOMJBefAwTiPIDrnH
+  servername: yy.997815.xyz
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7079
+- name: 🇳🇬 Nigeria - Netherite - 1969
   type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  servername: 171.22.183.158
+  server: 103.97.91.17
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  servername: la.freeguard.org
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7343
+- name: 🇳🇱 Netherlands - Netherite - 2220
   type: hysteria2
   server: promo.betust.net
   port: 443
   password: d4ca9415f0eac7897472e1e5b86d2e96
   servername: promo.betust.net
   tls: true
-- name: 🇳🇱 Netherlands - Netherite - 7750
+- name: 🇳🇱 Netherlands - Netherite - 2300
   type: hysteria2
   server: 147.45.149.88
   port: 8443
@@ -48,48 +46,41 @@ proxies:
   tls: true
   obfs: salamander
   obfs-password: SalamanderNL2026
-- name: 🇸🇪 Sweden - Netherite - 6033
+- name: 🇳🇱 Netherlands - Netherite - 9771
   type: hysteria2
-  server: 62.182.192.247
+  server: 50.7.38.243
   port: 443
-  password: 8e45bf00-1479-42fc-93b4-2afea7940557
-  servername: se.sk33t.lol
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  servername: promo.betust.net
   tls: true
-- name: 🇸🇪 Sweden - Netherite - 9231
+- name: 🇺🇸 United States - Netherite - 2213
   type: hysteria2
-  server: 48.102.166.185
-  port: 443
-  password: aa1277571258a76e3274aa6bb30e38aa
+  server: 198.44.19.125
+  port: 8444
+  password: 9180a5d0c6d210deafd3
+  servername: 198-44-19-125.sslip.io
   tls: true
   obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-- name: 🇺🇸 United States - Netherite - 2567
+  obfs-password: f8ceea3b22c936043d4e
+- name: 🇺🇸 United States - Netherite - 5517
   type: hysteria2
   server: 23.82.99.162
   port: 2443
   password: b652305a-0c63-4527-8cb3-0ea582076124
   servername: dal3.freeguard.org
   tls: true
-- name: 🇺🇸 United States - Netherite - 6821
-  type: hysteria2
-  server: 209.50.228.248
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  servername: ma2.freeguard.org
-  tls: true
 proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - 🇭🇰 Hong Kong SAR China - Netherite - 9642
-  - 🇰🇷 South Korea - Netherite - 4884
-  - 🇳🇱 Netherlands - Netherite - 2574
-  - 🇳🇱 Netherlands - Netherite - 7079
-  - 🇳🇱 Netherlands - Netherite - 7343
-  - 🇳🇱 Netherlands - Netherite - 7750
-  - 🇸🇪 Sweden - Netherite - 6033
-  - 🇸🇪 Sweden - Netherite - 9231
-  - 🇺🇸 United States - Netherite - 2567
-  - 🇺🇸 United States - Netherite - 6821
+  - 🇬🇧 United Kingdom - Netherite - 9471
+  - 🇮🇩 Indonesia - Netherite - 6957
+  - 🇯🇵 Japan - Netherite - 4711
+  - 🇳🇬 Nigeria - Netherite - 1969
+  - 🇳🇱 Netherlands - Netherite - 2220
+  - 🇳🇱 Netherlands - Netherite - 2300
+  - 🇳🇱 Netherlands - Netherite - 9771
+  - 🇺🇸 United States - Netherite - 2213
+  - 🇺🇸 United States - Netherite - 5517
 rules:
 - MATCH,PROXY
