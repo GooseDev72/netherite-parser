@@ -1,3 +1,4 @@
-# 🪨 Netherite Parser | 1 нод | фильтр по Hong Kong SAR China
+# 🪨 Netherite Parser | 2 нод | фильтр по Hong Kong SAR China
 # 🔌 автор @goosedev72_vpnsubs / @GooseDev72
-hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com:443?sni=3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20SAR%20China%20-%20Netherite%20-%209443
+hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com:443?sni=baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20SAR%20China%20-%20Netherite%20-%206304
+hysteria2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com:443?sni=3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20SAR%20China%20-%20Netherite%20-%207556
